@@ -1,0 +1,124 @@
+{
+ "slug": "si_tva-tele-payante",
+ "rubrique": "SI ÇA PASSE · TON ARGENT",
+ "source": "Sources : Selectra (27/11), Télé Satellite/AFP (27/11), Presse-citron (27/11)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+27 €",
+  "legende": "par an sur ton\nabonnement télé",
+  "tag": "SI LA TVA DOUBLE"
+ },
+ "phrases": [
+  {
+   "dit": "Si la TVA de ta télé payante double, ton abonnement pourrait te coûter 27 euros de plus par an.",
+   "affiche": "Si la TVA de ta télé payante double, ton abonnement pourrait te coûter **27 € de plus par an**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le gouvernement veut passer la TVA des abonnements télé de 10 à 20 pour cent.",
+   "affiche": "Le gouvernement veut passer la TVA des abonnements télé **de 10 % à 20 %**.",
+   "carte": {
+    "type": "checks",
+    "label": "TVA TÉLÉ PAYANTE",
+    "pas": 0.7,
+    "lignes": [
+     [
+      true,
+      "Chaînes en direct : 10 %"
+     ],
+     [
+      true,
+      "Netflix, Disney+ : déjà 20 %"
+     ],
+     [
+      false,
+      "Projet : tout à 20 %"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Pour un abonnement à 24 euros 99, c'est 2 euros 27 de plus par mois. Si la hausse est répercutée en entier.",
+   "affiche": "Concrètement ? Pour un abonnement à 24,99 €, c'est **2,27 € de plus par mois**. Si la hausse est répercutée en entier.",
+   "carte": {
+    "type": "calcul",
+    "label": "CALCUL SELECTRA · HAUSSE RÉPERCUTÉE",
+    "lignes": [
+      [
+      "Abonnement",
+      "24,99 €/mois",
+      0.3
+     ],
+     [
+      "TVA à 20 %",
+      "+ 2,27 €/mois",
+      1.1
+     ]
+    ],
+    "total": [
+     "Sur un an",
+     "+ 27 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Ce qui ne change pas : pour l'instant, ta facture reste la même.",
+   "affiche": "Ce qui ne change pas : pour l'instant, **ta facture reste la même.**"
+  },
+  {
+   "dit": "Pour le gouvernement, la télé payante doit être taxée comme Netflix, et ça rapporte 300 millions d'euros.",
+   "affiche": "Pour le gouvernement, la télé payante doit être **taxée comme Netflix**, et ça rapporte 300 millions d'euros.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Même taux que Netflix,",
+     "déjà à 20 %,",
+     "300 M€ de recettes."
+    ]
+   }
+  },
+  {
+   "dit": "Pour des sénateurs de tous bords, ça pèse sur ton pouvoir d'achat, et sur le financement du cinéma.",
+   "affiche": "Pour des sénateurs de tous bords, ça **pèse sur ton pouvoir d'achat**, et sur le financement du cinéma.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Sénateurs, de la gauche au RN",
+    "lignes": [
+     "Moins de pouvoir",
+     "d'achat, et moins",
+     "d'argent pour le cinéma."
+    ]
+   }
+  },
+  {
+   "dit": "Jeudi, le Sénat a supprimé la hausse. Mais le gouvernement peut encore la remettre d'ici la fin du budget.",
+   "affiche": "Jeudi, le Sénat a **supprimé la hausse**. Mais le gouvernement peut encore la remettre d'ici la fin du budget.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "REJETÉE",
+    "sous": "Sénat · 26/11",
+    "suite": "PEUT REVENIR",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
