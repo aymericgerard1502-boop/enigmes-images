@@ -7,7 +7,7 @@ Indicateurs suivis : vues, temps de visionnage moyen, % de visionnage complet, p
 ## Réglages validés (appliqués à toutes les vidéos)
 - Format « Si ça passe » : voix off Tom (Piper fr_FR-tom-medium, vitesse 0.88), arbitre narrateur, sous-titres mot à mot, cartes animées, un argument POUR et un CONTRE.
 - Accroche entière visible dès la première image (miniature).
-- Heure de publication aléatoire entre 12h et 21h30, une vidéo par jour.
+- Heure de publication aléatoire entre 12h et 21h30. Rythme : depuis le 1/12/2026, 20 vidéos par mois réparties régulièrement (≈ 2 jours sur 3), uniquement via Metricool, plus aucune publication manuelle (décision d'Aymeric le 30/11). Une vague = 5 vidéos, donc environ une semaine.
 - Durée 30-40 s, jamais plus de 45 s (vague 1, validée par Aymeric le 09/11).
 - Cible 18-30 ans, angle « ton argent, ta vie » (vague 2, gardée par Aymeric le 18/11).
 
