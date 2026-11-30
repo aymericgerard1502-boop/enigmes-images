@@ -1,0 +1,124 @@
+{
+ "slug": "si_titres-sejour",
+ "rubrique": "SI ÇA PASSE · TA VIE",
+ "source": "Sources : Public Sénat (28/11, 29/11), Médiaterranée (28/11)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+350 €",
+  "legende": "pour un premier\ntitre de séjour",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, un premier titre de séjour coûtera 350 euros de plus.",
+   "affiche": "Si ça passe, un premier titre de séjour coûtera **350 € de plus**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Samedi, le Sénat a voté un amendement Retailleau qui double ces taxes.",
+   "affiche": "Samedi, le Sénat a voté un amendement Retailleau qui **double ces taxes**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI AUGMENTE",
+    "pas": 0.7,
+    "lignes": [
+     [
+      true,
+      "Premier titre de séjour"
+     ],
+     [
+      true,
+      "Renouvellement"
+     ],
+     [
+      true,
+      "Naturalisation : 255 → 1 000 €"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Pour un jeune étranger qui vient bosser ici, le premier titre passe de 350 à 700 euros.",
+   "affiche": "Concrètement ? Pour un jeune étranger qui vient bosser ici, le premier titre passe **de 350 € à 700 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "PREMIER TITRE · TARIF NORMAL",
+    "lignes": [
+     [
+      "Taxe",
+      "300 → 600 €",
+      0.3
+     ],
+     [
+      "Timbre",
+      "50 → 100 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "En plus",
+     "+ 350 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Pour l'instant, rien ne bouge.",
+   "affiche": "Pour l'instant, **rien ne bouge.**"
+  },
+  {
+   "dit": "Pour la droite sénatoriale, les étrangers doivent payer le coût des démarches. 350 millions par an.",
+   "affiche": "Pour la droite sénatoriale, les étrangers doivent payer **le coût des démarches**. 350 millions par an.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Sénateurs LR (Retailleau)",
+    "lignes": [
+     "Payer le vrai coût",
+     "des démarches,",
+     "350 M€ par an."
+    ]
+   }
+  },
+  {
+   "dit": "Pour la gauche, c'est une charge de plus pour ceux qui viennent travailler. Le gouvernement est contre.",
+   "affiche": "Pour la gauche, c'est **une charge de plus** pour ceux qui viennent travailler. Le gouvernement est contre.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Gauche et gouvernement",
+    "lignes": [
+     "Une charge de plus",
+     "pour ceux qui viennent",
+     "travailler en France."
+    ]
+   }
+  },
+  {
+   "dit": "Le budget n'est pas fini : la mesure peut encore sauter.",
+   "affiche": "Le budget n'est pas fini : la mesure **peut encore sauter**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉE",
+    "sous": "Sénat · 28/11",
+    "suite": "PAS ENCORE LOI",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
