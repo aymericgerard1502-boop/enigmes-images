@@ -68,10 +68,13 @@ Résultat du test (20/11) : 3 versions envoyées (voix_A/B/C.mp3, correspondance
 3. La voix choisie remplace Tom à partir de la vague 5. Aucune vidéo publiée n'est retouchée.
 **Choix d'Aymeric (22/11) : voix A = Chatterbox Multilingual (MIT), clonée sur la lectrice CML-TTS 5476_3103 (CC BY 4.0), exagération 0,35, cfg 0,4.** Commande par défaut de tiktok_video.py ; `--tom` pour l'ancienne voix.
 
-### Vague 5 — EN COURS (25 → 30 nov., 6 vidéos)
+### Vague 5 (25 → 30 nov., 6 vidéos)
 Changement unique : la voix (conteuse féminine rythmée à la place de Tom). Le reste = format de la vague 4.
 Vidéos (programmées dans Buffer le 22/11) : Belle-Île 8 (25/11 18:43), Ankou 9 (26/11 18:15), Vendanges 7 (27/11 20:50), Belle-Île 9 (28/11 19:03), Ankou 10 (29/11 19:47), Vendanges 8 (30/11 20:29). Bilan : le 1er déc. Ankou choisi pour coller au persona (légendes bretonnes, paranormal doux).
-Hypothèse : temps moyen > 6 s (vague 4 : 3 à 4 s selon Aymeric). Puis calendrier de l'Avent dès le 1er décembre (jours 1 à 4 programmés le 25/11 : 1/12 17:55, 2/12 19:23, 3/12 20:30, 4/12 20:36).
+Hypothèse : temps moyen > 6 s (vague 4 : 3 à 4 s selon Aymeric).
+Résultat (1er/12, sans le 30/11 trop récent : 105 vues) : ~520 vues par vidéo (28/11 : seulement 201) · **3,7 s de visionnage moyen** (3,2 à 4,1 s) · ~8 likes par vidéo · 0 commentaire · 0 partage.
+Conclusion : hypothèse non validée. La voix de conteuse ne retient pas plus que Tom (vague 4 : 4,2 s) : les spectatrices partent avant que la voix n'ait le temps de compter, donc c'est la toute première image et la première seconde qui décident. La diffusion baisse aussi (vues et likes en recul depuis 3 vagues), signe que TikTok note le compte comme peu engageant. Puis calendrier de l'Avent dès le 1er décembre (jours 1 à 4 programmés le 25/11 : 1/12 17:55, 2/12 19:23, 3/12 20:30, 4/12 20:36 ; jours 5 à 10 le 1er/12 : 5/12 18:49, 6/12 18:55, 7/12 17:35, 8/12 19:51, 9/12 18:05, 10/12 19:16).
+Correction du 1er/12 : les légendes des jours 7 à 24 n'affichaient que 3 suspects (A, B, C) au lieu de 4 ou 5, et le coupable du jour 8 manquait ; planning.py liste désormais A à E, contrôle fait sur les 24 jours.
 
 ### Calendrier de l'Avent en direct (1er → 24 déc.) — PRÊT
 - PDF intérieur reçu le 22/11. `outils/extraire_train.py` extrait les énigmes 7 à 24, traduit chaque indice en contrainte logique, et un solveur vérifie que la solution est unique et que le coupable est celui des pages de solutions du livre : 18/18 OK. Plans redessinés en grille (voisinages lus sur les plans du livre).
