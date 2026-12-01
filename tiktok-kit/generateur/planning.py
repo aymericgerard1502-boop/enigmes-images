@@ -57,7 +57,8 @@ def items():
             noms = sorted(e["solution"])
             lines = [f"🎄 Calendrier de l'Avent · Jour {num}/24",
                      f"🔍 {e['titre']} : qui se trouvait {e['question_lieu'][1]} ?",
-                     "Tape A, B ou C en commentaire 👇 (" + " · ".join(f"{a} : {b}" for a, b in zip("ABC", noms)) + ")",
+                     f"Tape {', '.join('ABCDE'[:len(noms) - 1])} ou {'ABCDE'[len(noms) - 1]} en commentaire 👇 ("
+                     + " · ".join(f"{a} : {b}" for a, b in zip("ABCDE", noms)) + ")",
                      "Abonne-toi pour la suite demain : réponse au début de la prochaine vidéo."]
             if num > 1:
                 pe = enigme(slug, num - 1)
