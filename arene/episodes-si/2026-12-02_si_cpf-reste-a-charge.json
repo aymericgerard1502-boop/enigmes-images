@@ -1,0 +1,143 @@
+{
+ "slug": "si_cpf-reste-a-charge",
+ "rubrique": "SI ÇA PASSE · TA VIE",
+ "source": "Sources : Sénat (rapport n° 156), NosParlementaires, RH Matin",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+200 €",
+  "legende": "pour une formation\npayée avec ton CPF",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, une formation payée avec ton CPF pourra te coûter 200 euros de plus.",
+   "affiche": "Si ça passe, une formation payée avec ton CPF pourra te coûter **200 € de plus**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le budget 2027 ajoute une majoration, fixée par décret.",
+   "affiche": "Le budget 2027 ajoute une **majoration**, fixée par décret.",
+   "carte": {
+    "type": "checks",
+    "label": "ARTICLE 89 DU BUDGET",
+    "pas": 0.7,
+    "lignes": [
+     [
+      true,
+      "Aujourd'hui : 150 €"
+     ],
+     [
+      true,
+      "Majoration fixée par décret"
+     ],
+     [
+      true,
+      "Formations non cofinancées"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Un cours d'anglais que ton patron ne finance pas : d'après le Sénat, tu passes de 150 à 350 euros.",
+   "affiche": "Concrètement ? Un cours d'anglais que ton patron ne finance pas : d'après le Sénat, tu passes **de 150 € à 350 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : MAJORATION MAXIMALE",
+    "lignes": [
+     [
+      "Aujourd'hui",
+      "150 €",
+      0.3
+     ],
+     [
+      "Majoration",
+      "+ 200 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "À payer",
+     "350 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Pas de hausse pour les métiers en tension, la VAE, le bilan, ou si ton employeur cofinance.",
+   "affiche": "**Pas de hausse** pour les métiers en tension, la VAE, le bilan, ou si ton employeur cofinance.",
+   "carte": {
+    "type": "checks",
+    "label": "PAS DE MAJORATION",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Métiers en tension"
+     ],
+     [
+      false,
+      "VAE et bilan de compétences"
+     ],
+     [
+      false,
+      "Formation cofinancée"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, il faut responsabiliser, et économiser 350 millions.",
+   "affiche": "Pour le gouvernement, il faut **responsabiliser**, et économiser 350 millions.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Responsabiliser,",
+     "viser ton projet pro,",
+     "350 M€ d'économies."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les syndicats, de la CFDT à la CGT, c'est un frein à la formation.",
+   "affiche": "Pour les syndicats, de la CFDT à la CGT, c'est **un frein à la formation**.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Syndicats (CFDT, FO, CGT)",
+    "lignes": [
+     "Un frein à la formation,",
+     "pas une variable",
+     "d'ajustement budgétaire."
+    ]
+   }
+  },
+  {
+   "dit": "Rien n'est voté : le Sénat tranche d'ici le 9 décembre.",
+   "affiche": "Rien n'est voté : le Sénat tranche **d'ici le 9 décembre**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "EN DÉBAT",
+    "sous": "Sénat · vote le 9/12",
+    "suite": "RIEN N'EST VOTÉ",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
