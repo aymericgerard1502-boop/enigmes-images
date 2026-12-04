@@ -1,0 +1,113 @@
+{
+ "slug": "si_apl-parents-aises",
+ "rubrique": "SI ÇA PASSE · LOGEMENT",
+ "source": "Sources : Public Sénat, MoneyVox, PLF 2027 (exposé des motifs)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−180 €",
+  "legende": "d'APL par mois\nsi tes parents sont aisés",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, ton APL peut fondre : jusqu'à 180 euros de moins par mois, si tes parents sont aisés.",
+   "affiche": "Si ça passe, ton APL peut fondre : jusqu'à **180 € de moins par mois**, si tes parents sont aisés.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le Sénat vient de voter ça, dans le budget 2027.",
+   "affiche": "Le Sénat vient de voter ça, dans le **budget 2027**.",
+   "carte": {
+    "type": "checks",
+    "label": "AMENDEMENT VOTÉ AU SÉNAT",
+    "pas": 0.6,
+    "lignes": [
+     [true, "Étudiant rattaché à ses parents"],
+     [true, "Parents : 20 % les + aisés"],
+     [true, "APL réduite, puis supprimée"]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Tu n'es pas boursier, tu touches l'APL moyenne : 180 euros par mois. Au-delà d'un plafond, tu perds tout.",
+   "affiche": "Concrètement ? Tu n'es pas boursier, tu touches l'APL moyenne : 180 € par mois. Au-delà d'un plafond, **tu perds tout**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : APL MOYENNE, AU-DELÀ DU PLAFOND",
+    "lignes": [
+     ["APL moyenne", "180 €", 0.3],
+     ["Au-delà du plafond", "− 180 €", 1.1]
+    ],
+    "total": ["Par mois", "0 €", 1.9]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Le plafond ? Pas encore fixé, ce sera par décret. Et si tes parents sont sous le seuil, rien ne change.",
+   "affiche": "Le plafond ? **Pas encore fixé**, ce sera par décret. Et si tes parents sont sous le seuil, rien ne change.",
+   "carte": {
+    "type": "checks",
+    "label": "À SAVOIR",
+    "pas": 0.6,
+    "lignes": [
+     [null, "Plafond fixé par décret"],
+     [false, "Rien ne change sous le seuil"],
+     [false, "Rien avant la rentrée 2027"]
+    ]
+   }
+  },
+  {
+   "dit": "Pour la majorité du Sénat, c'est plus juste : l'aide va à ceux qui en ont besoin.",
+   "affiche": "Pour la majorité du Sénat, c'est **plus juste** : l'aide va à ceux qui en ont besoin.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Majorité du Sénat",
+    "lignes": [
+     "Plus redistributif :",
+     "l'aide pour ceux",
+     "qui en ont besoin."
+    ]
+   }
+  },
+  {
+   "dit": "Pour la gauche au Sénat, ça touche à l'autonomie des jeunes, et la brèche va s'élargir.",
+   "affiche": "Pour la gauche au Sénat, ça touche à **l'autonomie des jeunes**, et la brèche va s'élargir.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Gauche du Sénat",
+    "lignes": [
+     "Ça touche à",
+     "l'autonomie des jeunes,",
+     "la brèche va s'élargir."
+    ]
+   }
+  },
+  {
+   "dit": "Rien de définitif : le gouvernement est contre, et tout se rejoue en commission mixte.",
+   "affiche": "Rien de définitif : le gouvernement est contre, et tout se rejoue **en commission mixte**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Au Sénat · gouvernement contre",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
