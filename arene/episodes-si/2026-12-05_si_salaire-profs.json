@@ -1,0 +1,143 @@
+{
+ "slug": "si_salaire-profs",
+ "rubrique": "SI ÇA PASSE · ÉCOLE",
+ "source": "Sources : Public Sénat, L'Express Éducation, Sénat (compte rendu du 4/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+400 €",
+  "legende": "brut par mois\npour 44 000 profs",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, 44 000 profs gagnent environ 400 euros brut de plus par mois.",
+   "affiche": "Si ça passe, 44 000 profs gagnent environ **400 € brut de plus par mois**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le Sénat vient de voter ça, vendredi, dans le budget 2027.",
+   "affiche": "Le Sénat vient de voter ça, vendredi, dans le **budget 2027**.",
+   "carte": {
+    "type": "checks",
+    "label": "AMENDEMENT VOTÉ AU SÉNAT",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Profs en milieu de carrière"
+     ],
+     [
+      true,
+      "Du 5e au 8e échelon, plus vite"
+     ],
+     [
+      true,
+      "Payé par le Pacte enseignant"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Si ton prof est concerné : 400 euros brut par mois, ça fait 4 800 euros brut sur un an.",
+   "affiche": "Concrètement ? Si ton prof est concerné : 400 € brut par mois, ça fait **4 800 € brut sur un an**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : UN PROF CONCERNÉ, ANNÉE PLEINE",
+    "lignes": [
+     [
+      "Par mois",
+      "+ 400 €",
+      0.3
+     ],
+     [
+      "Sur 12 mois",
+      "× 12",
+      1.1
+     ]
+    ],
+    "total": [
+     "Par an (brut)",
+     "+ 4 800 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Par contre, rien pour les débutants. Et les 150 euros pour tous les profs ? Rejetés, trop chers.",
+   "affiche": "Par contre, **rien pour les débutants**. Et les 150 € pour tous les profs ? Rejetés, trop chers.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Rien pour les débutants"
+     ],
+     [
+      false,
+      "Pas de hausse du point d'indice"
+     ],
+     [
+      false,
+      "150 € pour tous : rejeté"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le rapporteur LR, les profs français sont devenus les smicards de l'école européenne.",
+   "affiche": "Pour le rapporteur LR, les profs français sont devenus **les smicards de l'école européenne**.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Rapporteur LR au Sénat",
+    "lignes": [
+     "Les profs français,",
+     "smicards de",
+     "l'école européenne."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les sénateurs socialistes, on prend dans la poche des uns pour payer les autres.",
+   "affiche": "Pour les sénateurs socialistes, on prend **dans la poche des uns** pour payer les autres.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Sénateurs socialistes",
+    "lignes": [
+     "On prend dans",
+     "la poche des uns",
+     "pour payer les autres."
+    ]
+   }
+  },
+  {
+   "dit": "Rien de définitif : le budget peut passer au quarante-neuf trois, et cette hausse peut sauter.",
+   "affiche": "Rien de définitif : le budget peut passer au **49.3**, et cette hausse peut sauter.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Au Sénat · gouvernement : sagesse",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
