@@ -84,6 +84,11 @@ Correction du 1er/12 : les légendes des jours 7 à 24 n'affichaient que 3 suspe
 - Leçons du rendu : à l'oral, prénoms seuls (« A, Constance. B, … » faisait bégayer la voix) ; nombres écrits en lettres ; vérification Whisper à 90 % avec 4 essais ; ne jamais lancer Whisper ou un autre calcul lourd pendant un rendu (le moteur de voix monte à ~5 Go et se fait tuer) ; Whisper est libéré avant chaque nouvel essai ; `VOIX_GRAINE=<n>` pour changer de graine si un jour échoue toujours au même endroit.
 - Commande : `python3 tiktok-kit/generateur/tiktok_video.py Le-Train-des-Neiges <jour> tiktok-videos/2026-12-<jj>_avent_jour<jj>.mp4 --avent` ; script de lot : relancer la boucle sur les jours manquants.
 
+#### Point du 6/12 (calendrier de l'Avent, jours 1 à 4)
+Vues 168 · 181 · 276 · 290 (~230 par vidéo, contre ~520 en vague 5 et ~750 en vague 2) · temps moyen 3,3 · 2,7 · 3,2 · 2,4 s (~2,9 s) · likes 3 · 6 · 1 · 7 · **0 commentaire A/B/C**. Jour 5 : chiffres pas encore remontés.
+Lecture : la diffusion par TikTok continue de baisser et personne ne répond au choix A/B/C ; le format calendrier ne fait pas revenir les spectatrices pour l'instant. Abonnés et ventes KDP : toujours pas communiqués par Aymeric (demandés le 25/11 et le 1er/12).
+Programmation : jours 11 à 15 ajoutés le 6/12 (11/12 18:28, 12/12 18:16, 13/12 18:23, 14/12 18:17, 15/12 18:45). Prochain passage : le 11/12 (jours 16 à 20), puis le 16/12 (21 à 24).
+
 ### Audience (TikTok Studio, 20/11)
 90-93 % de femmes ; ~78 % de 18-34 ans (18-24 : 41-45 % ; 25-34 : 33-36 %) ; ~90 % en France. 100 % de non-abonnées, 89 % de nouvelles spectatrices : personne ne revient ni ne s'abonne.
 Persona cible : femmes de 16 à 35 ans qui aiment le mystère, l'horreur douce et le paranormal. Voix : féminine, posée, conteuse, légèrement chuchotée.
