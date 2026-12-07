@@ -1,0 +1,139 @@
+{
+ "slug": "si_taxe-assurance-auto",
+ "rubrique": "SI ÇA PASSE · TRANSPORTS",
+ "source": "Sources : Sénat (26/11 et 3/12), Assurland, Tout sur mes finances",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+4,50 €",
+  "legende": "par an sur les options\nde ton assurance auto",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, ton assurance auto te coûte environ 4 euros 50 de plus par an.",
+   "affiche": "Si ça passe, ton assurance auto te coûte environ **4,50 € de plus par an**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le budget 2027 monte la taxe sur les garanties en option : de 18 à 18,9 %.",
+   "affiche": "Le budget 2027 monte la taxe sur les **garanties en option** : de 18 à 18,9 %.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUE PRÉVOIT LE BUDGET 2027",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Vol, incendie, bris de glace"
+     ],
+     [
+      true,
+      "Taxe : 18 % → 18,9 %"
+     ],
+     [
+      true,
+      "Dès le 1er janvier 2027"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Pour 500 euros d'options par an, la taxe passe de 90 euros à 94 euros 50.",
+   "affiche": "Concrètement ? Pour 500 € d'options par an, la taxe passe de 90 à **94,50 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : 500 € D'OPTIONS HT",
+    "lignes": [
+     [
+      "Taxe aujourd'hui",
+      "90 €",
+      0.3
+     ],
+     [
+      "Taxe en 2027",
+      "94,50 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "En plus par an",
+     "+ 4,50 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, ta responsabilité civile obligatoire, elle, n'est pas touchée.",
+   "affiche": "Bon, ta **responsabilité civile** obligatoire, elle, n'est pas touchée.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "RC obligatoire : intacte"
+     ],
+     [
+      false,
+      "Hausse si l'assureur suit"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, cet argent doit financer la lutte contre les incendies.",
+   "affiche": "Pour le gouvernement, cet argent doit financer **la lutte contre les incendies**.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Financer la lutte",
+     "contre les incendies",
+     "et les pompiers."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les sénateurs RN, ça pèse encore sur le portefeuille des automobilistes.",
+   "affiche": "Pour les sénateurs RN, ça pèse encore sur **le portefeuille des automobilistes**.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Sénateurs RN",
+    "lignes": [
+     "Ça pèse encore",
+     "sur le portefeuille",
+     "des automobilistes."
+    ]
+   }
+  },
+  {
+   "dit": "Le Sénat a voté la hausse, pour les pompiers des départements. Rien de définitif : vote final mercredi.",
+   "affiche": "Le Sénat a voté la hausse, pour les pompiers des départements. **Rien de définitif** : vote final mercredi.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Au Sénat · vote d'ensemble le 9/12",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
