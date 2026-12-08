@@ -1,0 +1,135 @@
+{
+ "slug": "si_pass-culture",
+ "rubrique": "SI ÇA PASSE · CULTURE",
+ "source": "Sources : Public Sénat (7/12), PolitiqueMatin (8/12), Service Public",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−150 €",
+  "legende": "le pass Culture\nde tes 18 ans",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, les 150 euros du pass Culture de tes 18 ans risquent de disparaître.",
+   "affiche": "Si ça passe, les **150 €** du pass Culture de tes 18 ans risquent de disparaître.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le Sénat a voté une coupe de 90 millions sur la part individuelle du pass.",
+   "affiche": "Le Sénat a voté une coupe de **90 millions** sur la part individuelle du pass.",
+   "carte": {
+    "type": "calcul",
+    "label": "PART INDIVIDUELLE · BUDGET 2027",
+    "lignes": [
+     [
+      "Prévu",
+      "111 M€",
+      0.3
+     ],
+     [
+      "Coupé",
+      "− 90 M€",
+      1.1
+     ]
+    ],
+    "total": [
+     "Il reste",
+     "≈ 21 M€",
+     1.9
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Ce qui reste sert surtout à ceux qui ont déjà des droits ouverts.",
+   "affiche": "Concrètement ? Ce qui reste sert surtout à ceux qui ont **déjà des droits ouverts**.",
+   "carte": {
+    "type": "checks",
+    "label": "HYPOTHÈSE : 18 ANS, SANS DROITS OUVERTS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Aujourd'hui : 150 €"
+     ],
+     [
+      true,
+      "Avec la coupe : 0 €"
+     ]
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, le pass Culture des sorties scolaires, lui, n'est pas touché.",
+   "affiche": "Bon, le pass Culture des **sorties scolaires**, lui, n'est pas touché.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Part scolaire : 55 M€ intacts"
+     ],
+     [
+      false,
+      "Droits déjà ouverts : gardés"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour les sénateurs LR, c'est un dispositif coûteux, qui n'aide pas assez les jeunes modestes.",
+   "affiche": "Pour les sénateurs LR, c'est un dispositif **coûteux**, qui n'aide pas assez les jeunes modestes.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Sénateurs LR",
+    "lignes": [
+     "Un dispositif coûteux,",
+     "qui aide peu",
+     "les jeunes modestes."
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, il fait vivre les librairies et les cinémas indépendants.",
+   "affiche": "Pour le gouvernement, il fait vivre **les librairies et les cinémas** indépendants.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Il fait vivre",
+     "librairies et cinés",
+     "indépendants."
+    ]
+   }
+  },
+  {
+   "dit": "Le Sénat a adopté la coupe, 182 voix contre 155. Rien de définitif : vote final mercredi.",
+   "affiche": "Le Sénat a adopté la coupe, 182 voix contre 155. **Rien de définitif** : vote final mercredi.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Au Sénat · vote d'ensemble le 9/12",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
