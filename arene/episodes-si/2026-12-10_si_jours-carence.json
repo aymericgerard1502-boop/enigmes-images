@@ -1,0 +1,135 @@
+{
+ "slug": "si_jours-carence",
+ "rubrique": "SI ÇA PASSE · FONCTION PUBLIQUE",
+ "source": "Sources : JeChange, Planet, Social Mag (2/12), Public Sénat, LCP (9/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−144 €",
+  "legende": "par semaine d'arrêt maladie\nsi tu bosses pour l'État",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, une semaine d'arrêt maladie te coûte 144 euros de plus. Si tu bosses pour l'État.",
+   "affiche": "Si ça passe, une semaine d'arrêt maladie te coûte **144 €** de plus. Si tu bosses pour l'État.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Le Sénat veut trois jours de carence pour les agents de l'État, au lieu d'un.",
+   "affiche": "Le Sénat veut **trois jours de carence** pour les agents de l'État, au lieu d'un.",
+   "carte": {
+    "type": "checks",
+    "label": "JOURS NON PAYÉS EN ARRÊT MALADIE",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Aujourd'hui : 1 jour"
+     ],
+     [
+      true,
+      "Avec le Sénat : 3 jours"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "À 2 400 euros brut, une semaine d'arrêt te coûte 128 euros. Avec trois jours, 272.",
+   "affiche": "À 2 400 € brut, une semaine d'arrêt te coûte 128 €. Avec trois jours, **272 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : 2 400 € BRUT · 7 JOURS D'ARRÊT",
+    "lignes": [
+     [
+      "Perte aujourd'hui",
+      "− 128 €",
+      0.3
+     ],
+     [
+      "Avec 3 jours",
+      "− 272 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "En plus",
+     "− 144 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, hôpitaux, mairies et longues maladies ne sont pas concernés.",
+   "affiche": "Bon, hôpitaux, mairies et longues maladies **ne sont pas concernés**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Hôpitaux, mairies : pas visés"
+     ],
+     [
+      false,
+      "Longue maladie : exclue"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le rapporteur LR du Sénat, on s'aligne sur le privé, où la Sécu paie dès le quatrième jour.",
+   "affiche": "Pour le rapporteur LR du Sénat, on **s'aligne sur le privé**, où la Sécu paie dès le 4e jour.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Rapporteur LR (Sénat)",
+    "lignes": [
+     "S'aligner sur le privé :",
+     "la Sécu paie",
+     "dès le 4e jour."
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, c'est injuste : dans le privé, l'employeur paie 70 % des jours de carence.",
+   "affiche": "Pour le gouvernement, c'est injuste : dans le privé, l'employeur paie **70 %** des jours de carence.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Dans le privé,",
+     "70 % des jours payés",
+     "par l'employeur."
+    ]
+   }
+  },
+  {
+   "dit": "Voté au Sénat, contre l'avis du gouvernement. Rien de définitif : quarante-neuf trois attendu vendredi.",
+   "affiche": "Voté au Sénat, contre l'avis du gouvernement. **Rien de définitif** : 49.3 attendu vendredi.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Au Sénat le 1/12 · 49.3 attendu le 11/12",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
