@@ -1,0 +1,158 @@
+{
+ "slug": "si_bourses-100000",
+ "rubrique": "SI ÇA PASSE · ÉTUDIANTS",
+ "source": "Sources : info.gouv.fr, L'Etudiant, NosParlementaires, Public Sénat (7-8/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+100 000",
+  "legende": "boursiers de plus\nà la rentrée 2027",
+  "tag": "SI LE BUDGET PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si ça passe, cent mille étudiants de plus deviennent boursiers à la rentrée 2027.",
+   "affiche": "Si ça passe, **100 000** étudiants de plus deviennent boursiers à la rentrée 2027.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Lundi, face aux blocages, le Premier ministre l'a promis.",
+   "affiche": "Lundi, face aux blocages, le **Premier ministre** l'a promis.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUE PRÉVOIT LE PLAN",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Seuils de revenus revus"
+     ],
+     [
+      true,
+      "750 000 boursiers (+15 %)"
+     ],
+     [
+      true,
+      "Bourses indexées sur l'inflation"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement, si tu passes sous le nouveau plafond, le premier échelon, c'est 1 454 euros par an.",
+   "affiche": "Concrètement, si tu passes sous le nouveau plafond, le premier échelon, c'est **1 454 €** par an.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : ÉCHELON 0 BIS · 2026-27",
+    "lignes": [
+     [
+      "Par mois",
+      "145,40 €",
+      0.3
+     ],
+     [
+      "Versé sur",
+      "10 mois",
+      1.0
+     ]
+    ],
+    "total": [
+     "Par an",
+     "1 454 €",
+     1.8
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Et boursier, plus de frais d'inscription ni de CVEC.",
+   "affiche": "Et boursier, plus de **frais d'inscription** ni de CVEC.",
+   "carte": {
+    "type": "checks",
+    "label": "BOURSIER = EXONÉRÉ",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Frais d'inscription : 0 €"
+     ],
+     [
+      true,
+      "CVEC : 0 €"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Le hic : les nouveaux plafonds ne sont pas encore fixés.",
+   "affiche": "Le hic : les nouveaux plafonds **ne sont pas encore fixés**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QU'ON NE SAIT PAS ENCORE",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Plafonds : pas publiés"
+     ],
+     [
+      false,
+      "Hausse : pas chiffrée"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour la Fage, syndicat étudiant : des avancées historiques, une bouffée d'air.",
+   "affiche": "Pour la Fage, syndicat étudiant : des **avancées historiques**, une bouffée d'air.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Fage (syndicat étudiant)",
+    "lignes": [
+     "Des avancées",
+     "historiques, une",
+     "bouffée d'air."
+    ]
+   }
+  },
+  {
+   "dit": "Pour la droite au Sénat : le gouvernement cède au mouvement étudiant, sans vraie réforme.",
+   "affiche": "Pour la droite au Sénat : le gouvernement **cède au mouvement étudiant**, sans vraie réforme.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Droite sénatoriale (LR)",
+    "lignes": [
+     "Céder au mouvement",
+     "étudiant, sans",
+     "vraie réforme."
+    ]
+   }
+  },
+  {
+   "dit": "Pour l'instant, c'est une annonce, pas encore votée. Rien de définitif.",
+   "affiche": "Pour l'instant, c'est une annonce, pas encore votée. **Rien de définitif.**",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ANNONCÉ",
+    "sous": "Le 7/12 · pas encore voté",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
