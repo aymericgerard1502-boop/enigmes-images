@@ -89,6 +89,12 @@ Vues 168 · 181 · 276 · 290 (~230 par vidéo, contre ~520 en vague 5 et ~750 e
 Lecture : la diffusion par TikTok continue de baisser et personne ne répond au choix A/B/C ; le format calendrier ne fait pas revenir les spectatrices pour l'instant. Abonnés et ventes KDP : toujours pas communiqués par Aymeric (demandés le 25/11 et le 1er/12).
 Programmation : jours 11 à 15 ajoutés le 6/12 (11/12 18:28, 12/12 18:16, 13/12 18:23, 14/12 18:17, 15/12 18:45). Prochain passage : le 11/12 (jours 16 à 20), puis le 16/12 (21 à 24).
 
+#### Point du 13/12 (jours 5 à 10 ; passage prévu le 11/12, fait le 13/12)
+Vues 264 · 254 · 201 · 313 · 273 · 235 (~255 par vidéo) · temps moyen 2,2 · 2,5 · 3,0 · 3,0 · 3,0 · 2,7 s (~2,7 s) · likes 1 · 2 · 0 · 8 · 2 · 4 · partages 2 (jour 10) · **toujours 0 commentaire**. Jours 11 et 12 publiés sans erreur, chiffres pas encore relevés.
+Lecture : plateau autour de 250 vues, plus de baisse mais pas de reprise ; le temps moyen (< 3 s pour une vidéo de ~52 s) montre que presque personne ne dépasse l'accroche. Le calendrier ne crée pas de rendez-vous. Abonnés et ventes KDP : toujours pas communiqués.
+Programmation : jours 16 à 20 ajoutés le 13/12 (16/12 19:12, 17/12 18:34, 18/12 18:21, 19/12 18:47, 20/12 18:09) ; 8 posts en attente (13 à 20). Fichiers en ligne vérifiés (tailles publiques = tailles locales).
+Note technique : `upload_asset` de Buffer demande une reconnexion du connecteur ; contournement qui marche : `assets: [{video: {url: <raw GitHub>, metadata: {thumbnailOffset: 1500}}}]` dans `create_post`.
+
 ### Audience (TikTok Studio, 20/11)
 90-93 % de femmes ; ~78 % de 18-34 ans (18-24 : 41-45 % ; 25-34 : 33-36 %) ; ~90 % en France. 100 % de non-abonnées, 89 % de nouvelles spectatrices : personne ne revient ni ne s'abonne.
 Persona cible : femmes de 16 à 35 ans qui aiment le mystère, l'horreur douce et le paranormal. Voix : féminine, posée, conteuse, légèrement chuchotée.
