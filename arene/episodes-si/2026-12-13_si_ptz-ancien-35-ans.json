@@ -1,0 +1,143 @@
+{
+ "slug": "si_ptz-ancien-35-ans",
+ "rubrique": "SI ÇA PASSE · LOGEMENT",
+ "source": "Sources : Sénat (24/11), MoneyVox (11/12), MySweetImmo (12/12), Pretto",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "35 ans",
+  "legende": "l'âge limite du prêt\nà taux zéro dans l'ancien",
+  "tag": "SI LE BUDGET PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si le budget passe, le prêt à taux zéro s'ouvre à l'ancien en ville. Mais avant tes 35 ans.",
+   "affiche": "Si le budget passe, le prêt à taux zéro s'ouvre à l'ancien en ville. Mais **avant tes 35 ans.**",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Aujourd'hui, dans l'ancien, il est réservé aux zones peu tendues.",
+   "affiche": "Aujourd'hui, dans l'ancien, il est réservé aux **zones peu tendues.**",
+   "carte": {
+    "type": "checks",
+    "label": "AUJOURD'HUI",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Neuf : partout en France"
+     ],
+     [
+      true,
+      "Ancien : zones B2 et C"
+     ],
+     [
+      false,
+      "Ancien en zone tendue"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Là, il s'ouvre aux zones tendues, comme Paris. Si chaque emprunteur a moins de 35 ans.",
+   "affiche": "Là, il s'ouvre aux zones tendues, comme Paris. Si chaque emprunteur a **moins de 35 ans.**",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUE PRÉVOIT LE TEXTE",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Zones A bis, A et B1"
+     ],
+     [
+      true,
+      "Chaque emprunteur < 35 ans"
+     ],
+     [
+      true,
+      "Plafonds de revenus gardés"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Le hic : un quart du coût en travaux. Pour un appart à 150 000 euros, 50 000 euros de travaux.",
+   "affiche": "Le hic : **25 %** du coût en travaux. Pour un appart à 150 000 €, **50 000 €** de travaux.",
+   "carte": {
+    "type": "calcul",
+    "label": "EXEMPLE : APPART ANCIEN",
+    "lignes": [
+     [
+      "Prix",
+      "150 000 €",
+      0.3
+     ],
+     [
+      "Travaux minimum",
+      "50 000 €",
+      1.0
+     ]
+    ],
+    "total": [
+     "Part des travaux",
+     "25 %",
+     1.8
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Pour la sénatrice qui l'a fait voter : les jeunes actifs sont les premières victimes de la crise.",
+   "affiche": "Pour la sénatrice qui l'a fait voter : les jeunes actifs sont les **premières victimes** de la crise.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Amel Gacquerre (autrice, Sénat)",
+    "lignes": [
+     "Jeunes actifs :",
+     "premières victimes",
+     "de la crise."
+    ]
+   }
+  },
+  {
+   "dit": "Pour la commission des finances du Sénat : risque de doublon avec le prêt à taux zéro des parents.",
+   "affiche": "Pour la commission des finances du Sénat : risque de **doublon** avec le prêt à taux zéro des parents.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Commission des finances (Sénat)",
+    "lignes": [
+     "Risque de doublon",
+     "avec le prêt à 0 %",
+     "des parents."
+    ]
+   }
+  },
+  {
+   "dit": "Le gouvernement était contre, puis l'a gardé dans son quarante-neuf trois. Censure lundi. Rien de définitif.",
+   "affiche": "Le gouvernement était contre, puis l'a gardé dans son 49.3. Censure lundi. **Rien de définitif.**",
+   "carte": {
+    "type": "tampon",
+    "tampon": "49.3",
+    "sous": "Gardé le 11/12 · censure lundi 14/12",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
