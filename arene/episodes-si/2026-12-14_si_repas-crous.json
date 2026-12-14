@@ -1,0 +1,140 @@
+{
+ "slug": "si_repas-crous",
+ "rubrique": "SI ÇA PASSE · ÉTUDIANTS",
+ "source": "Sources : Public Sénat (8/12), L'Express Éducation (9/12), Study in France (6/11)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+46 €",
+  "legende": "par mois pour manger\nau Crous",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si le repas Crous à 3 euros 30 revient, tu paies 46 euros de plus par mois.",
+   "affiche": "Si le repas Crous à 3,30 € revient, tu paies **46 € de plus** par mois.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Aujourd'hui, c'est 1 euro pour tous les étudiants.",
+   "affiche": "Aujourd'hui, c'est **1 €** pour **tous** les étudiants.",
+   "carte": {
+    "type": "checks",
+    "label": "AUJOURD'HUI · DEPUIS MAI 2026",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Boursiers : 1 €"
+     ],
+     [
+      true,
+      "Non-boursiers : 1 €"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Au Sénat, la droite voulait remettre les non-boursiers à 3 euros 30.",
+   "affiche": "Au Sénat, la droite voulait remettre les non-boursiers à **3,30 €**.",
+   "geste": "pointe"
+  },
+  {
+   "dit": "Non-boursier, cinq midis par semaine ? 2 euros 30 de plus par repas, environ 46 euros par mois.",
+   "affiche": "Non-boursier, cinq midis par semaine ? 2,30 € de plus par repas, environ **46 € par mois**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : NON-BOURSIER, 5 MIDIS / SEMAINE",
+    "lignes": [
+     [
+      "Par repas",
+      "+ 2,30 €",
+      0.3
+     ],
+     [
+      "Repas par mois",
+      "≈ 20",
+      1.1
+     ]
+    ],
+    "total": [
+     "Par mois",
+     "≈ + 46 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Les boursiers et les précaires, eux, resteraient à 1 euro.",
+   "affiche": "Les **boursiers** et les précaires, eux, resteraient à 1 €.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGERAIT PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Boursiers : 1 €"
+     ],
+     [
+      false,
+      "Étudiants précaires : 1 €"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour la rapporteure du Sénat, le 1 euro aide aussi les plus aisés. Mieux vaut financer les bourses.",
+   "affiche": "Pour la rapporteure du Sénat, le 1 € aide aussi les plus **aisés**. Mieux vaut financer les bourses.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Rapporteure du Sénat",
+    "lignes": [
+     "Le 1 € profite aussi",
+     "aux étudiants aisés :",
+     "cibler les bourses."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les écologistes, cinquante pour cent de repas en plus, c'est la preuve d'un vrai besoin.",
+   "affiche": "Pour les écologistes, **+50 % de repas**, c'est la preuve d'un vrai besoin.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Sénateurs écologistes",
+    "lignes": [
+     "+50 % de repas",
+     "servis en un an :",
+     "un vrai besoin."
+    ]
+   }
+  },
+  {
+   "dit": "Le Sénat a rejeté l'idée le 8 décembre. Le 1 euro reste, mais le budget n'est pas encore voté.",
+   "affiche": "Le Sénat a **rejeté** l'idée le 8 décembre. Le 1 € reste, mais le budget n'est **pas encore voté**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "REJETÉ",
+    "sous": "Au Sénat · 8/12 · 173 contre 156",
+    "suite": "PAS DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
