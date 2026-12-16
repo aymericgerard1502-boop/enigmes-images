@@ -1,0 +1,135 @@
+{
+ "slug": "si_ticket-resto-double-plafond",
+ "rubrique": "SI ÇA PASSE · TRAVAIL",
+ "source": "Sources : Maire-info (15/12), Public Sénat (14/12), Au cœur du CHR (15/12), Echos Plus (15/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+50 %",
+  "legende": "max de plafond en plus\nau resto qu'en courses",
+  "tag": "LOI ADOPTÉE"
+ },
+ "phrases": [
+  {
+   "dit": "C'est voté : ton ticket resto aura deux plafonds, jusqu'à 50 % de plus au resto qu'en courses.",
+   "affiche": "C'est voté : ton ticket resto aura deux plafonds, jusqu'à **50 % de plus** au resto qu'en courses.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Aujourd'hui, c'est 25 euros par jour partout.",
+   "affiche": "Aujourd'hui, c'est **25 € par jour** partout.",
+   "carte": {
+    "type": "checks",
+    "label": "AUJOURD'HUI",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "25 € par jour, partout"
+     ],
+     [
+      true,
+      "Resto et supermarché"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "En 2028, si les courses restent à 25 euros, le resto passerait à 30, voire 37 euros 50.",
+   "affiche": "En 2028, si les courses restent à 25 €, le resto passerait à 30, voire **37,50 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : COURSES À 25 € / JOUR",
+    "lignes": [
+     [
+      "Courses",
+      "25 €",
+      0.3
+     ],
+     [
+      "Resto, +20 %",
+      "30 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "Resto, +50 %",
+     "37,50 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Pour tes courses, le riz et la farine restent autorisés même le dimanche.",
+   "affiche": "Pour tes courses, le riz et la farine **restent autorisés** même le dimanche.",
+   "carte": {
+    "type": "checks",
+    "label": "AUSSI DANS LA LOI · 2028",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Riz, farine : autorisés"
+     ],
+     [
+      true,
+      "Paiement le dimanche"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour les restaurateurs, le ticket sert d'abord au déjeuner. Leur part a chuté depuis 2022.",
+   "affiche": "Pour les restaurateurs, le ticket sert **d'abord** au déjeuner. Leur part a chuté depuis 2022.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Restaurateurs (GHR, UMIH)",
+    "lignes": [
+     "Le ticket sert d'abord",
+     "à déjeuner au resto :",
+     "leur part a chuté."
+    ]
+   }
+  },
+  {
+   "dit": "Pour la grande distribution, ça pénalise les salariés. Le ticket paie un repas, pas un secteur.",
+   "affiche": "Pour la grande distribution, ça **pénalise** les salariés. Le ticket paie un repas, pas un secteur.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Grande distribution (FCD)",
+    "lignes": [
+     "Ça pénalise",
+     "les salariés : un repas,",
+     "pas un secteur."
+    ]
+   }
+  },
+  {
+   "dit": "Loi adoptée pour de bon le 14 décembre. Les montants ? Par décret.",
+   "affiche": "Loi adoptée **pour de bon** le 14 décembre. Les montants ? Par décret.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Parlement · 14/12 · définitif · montants",
+    "suite": "PAR DÉCRET",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
