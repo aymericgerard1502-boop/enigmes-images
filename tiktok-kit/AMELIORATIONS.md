@@ -95,6 +95,13 @@ Lecture : plateau autour de 250 vues, plus de baisse mais pas de reprise ; le te
 Programmation : jours 16 à 20 ajoutés le 13/12 (16/12 19:12, 17/12 18:34, 18/12 18:21, 19/12 18:47, 20/12 18:09) ; 8 posts en attente (13 à 20). Fichiers en ligne vérifiés (tailles publiques = tailles locales).
 Note technique : `upload_asset` de Buffer demande une reconnexion du connecteur ; contournement qui marche : `assets: [{video: {url: <raw GitHub>, metadata: {thumbnailOffset: 1500}}}]` dans `create_post`.
 
+#### Point du 16/12 (jours 11 à 15)
+Vues 547 · 467 · 422 · 686 · 219 (jour 15 publié la veille) ; jours 11 à 14 : ~530 par vidéo, le double des jours 5 à 10. Temps moyen 3,0 · 3,2 · 3,3 · 3,8 · 2,7 s. Likes 3 · 5 · 4 · 10 · 2. **Premier commentaire** (jour 12).
+Lecture : rebond net de la diffusion à mi-calendrier (le jour 14 est le meilleur temps moyen depuis la vague 4), sans changement de notre côté ; à confirmer sur les jours 15 à 20 avant d'en tirer une règle.
+Programmation : jours 21 à 24 ajoutés le 16/12 (21/12 18:38, 22/12 18:14, 23/12 18:52, 24/12 17:41, plus tôt car réveillon) ; 9 posts en attente (16 à 24). Fichiers en ligne vérifiés. Le calendrier est entièrement programmé.
+Point d'attention : la légende du jour 24 promet « réponse au début de la prochaine vidéo » → il faut publier au moins une vidéo après le 24 (révélation du coupable du jour 24).
+Proposé à Aymeric le 16/12 : vague 6 du 26 au 30/12 avec La Nuit de l'Ankou (ambiance brume/bougies/légendes bretonnes, choix A/B/C conservé, commentaire épinglé), la 1re vidéo ouvrant sur la réponse du jour 24. Par défaut sans réponse le 22/12 : une seule vidéo de révélation le 25 ou 26/12, puis pause.
+
 ### Audience (TikTok Studio, 20/11)
 90-93 % de femmes ; ~78 % de 18-34 ans (18-24 : 41-45 % ; 25-34 : 33-36 %) ; ~90 % en France. 100 % de non-abonnées, 89 % de nouvelles spectatrices : personne ne revient ni ne s'abonne.
 Persona cible : femmes de 16 à 35 ans qui aiment le mystère, l'horreur douce et le paranormal. Voix : féminine, posée, conteuse, légèrement chuchotée.
