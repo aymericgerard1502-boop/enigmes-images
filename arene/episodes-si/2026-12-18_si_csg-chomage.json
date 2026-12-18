@@ -1,0 +1,148 @@
+{
+ "slug": "si_csg-chomage",
+ "rubrique": "SI ÇA PASSE · TRAVAIL",
+ "source": "Sources : Sénat (13/11), MoneyVox (15/12), JeChange (13/12), NosParlementaires",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−44 €",
+  "legende": "par mois sur un chômage\nde 1 500 € brut"
+ },
+ "phrases": [
+  {
+   "dit": "Si le budget passe, une allocation chômage de 1 500 euros brut perd 44 euros par mois.",
+   "affiche": "Si le budget passe, une allocation chômage de 1 500 € brut perd **44 € par mois**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "La règle : la CSG sur le chômage passe de 6,2 à 9,2 %. Comme sur un salaire.",
+   "affiche": "La règle : la CSG sur le chômage passe de **6,2 à 9,2 %**. Comme sur un salaire.",
+   "carte": {
+    "type": "checks",
+    "label": "CSG SUR LE CHÔMAGE · 1/01/2027",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Aujourd'hui : 6,2 %"
+     ],
+     [
+      true,
+      "Demain : 9,2 %"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement, trois points en plus, sur presque tout ton brut.",
+   "affiche": "Concrètement, **trois points** en plus, sur presque tout ton brut.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : 1 500 € BRUT, TAUX NORMAL",
+    "lignes": [
+     [
+      "Base CSG (98,25 %)",
+      "1 474 €",
+      0.3
+     ],
+     [
+      "+3 points de CSG",
+      "× 3 %",
+      1.1
+     ]
+    ],
+    "total": [
+     "Par mois",
+     "−44 €",
+     1.9
+    ]
+   }
+  },
+  {
+   "dit": "Et sur un an ? Environ 530 euros de moins.",
+   "affiche": "Et sur un an ? Environ **530 € de moins**.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 530,
+    "prefixe": "−",
+    "suffixe": " €",
+    "legende": [
+     "par an, au taux normal",
+     "sur 1 500 € brut par mois"
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, si tes revenus sont modestes, tu restes exonéré ou à 3,8 %.",
+   "affiche": "Bon, si tes revenus sont modestes, tu restes **exonéré** ou à 3,8 %.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Revenus modestes : exonéré"
+     ],
+     [
+      true,
+      "Taux réduit : 3,8 %"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le sénateur Martin Lévrier, c'est l'équité : à revenu égal, même CSG qu'un actif.",
+   "affiche": "Pour le sénateur Martin Lévrier, c'est **l'équité** : à revenu égal, même CSG qu'un actif.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Martin Lévrier (RDPI, Sénat)",
+    "lignes": [
+     "C'est l'équité :",
+     "à revenu égal,",
+     "même CSG qu'un actif."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les socialistes, ce budget fait payer les malades, les chômeurs et les retraités.",
+   "affiche": "Pour les socialistes, ce budget fait **payer** les malades, les chômeurs et les retraités.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Députés socialistes (PS)",
+    "lignes": [
+     "Ce budget",
+     "fait payer les malades",
+     "et les chômeurs."
+    ]
+   }
+  },
+  {
+   "dit": "Voté au Sénat, gardé au quarante-neuf trois. Dernières motions de censure ce vendredi.",
+   "affiche": "Voté au Sénat, gardé au 49.3. **Dernières motions de censure** ce vendredi.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "49.3",
+    "sous": "Sénat 13/11 · gardé au budget · censure",
+    "suite": "LE 18/12",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
