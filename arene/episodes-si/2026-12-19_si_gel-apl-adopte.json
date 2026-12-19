@@ -1,0 +1,150 @@
+{
+ "slug": "si_gel-apl-adopte",
+ "rubrique": "SI ÇA PASSE · LOGEMENT",
+ "source": "Sources : LCP, Ouest-France (18/12), MoneyVox, ImmoJeune, Radio Orient",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−27,60 €",
+  "legende": "par an sur une APL\nde 200 € par mois",
+  "tag": "BUDGET ADOPTÉ"
+ },
+ "phrases": [
+  {
+   "dit": "C'est voté : tes APL gelées en 2027. Sur 200 euros d'aide, 27 euros 60 de moins par an.",
+   "affiche": "C'est voté : tes APL gelées en 2027. Sur 200 € d'aide, **27,60 € de moins** par an.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Chaque premier octobre, les APL suivent les loyers. En 2027, rien.",
+   "affiche": "Chaque 1er octobre, les APL suivent les loyers. En 2027, **rien**.",
+   "carte": {
+    "type": "checks",
+    "label": "APL · 1er OCTOBRE 2027",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Hausse comme les loyers"
+     ],
+     [
+      true,
+      "Gel : même montant"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "La dernière hausse ? 1,15 %. Sur 200 euros, 2 euros 30 par mois.",
+   "affiche": "La dernière hausse ? **1,15 %**. Sur 200 €, 2,30 € par mois.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : APL DE 200 €, HAUSSE DE 1,15 %",
+    "lignes": [
+     [
+      "APL par mois",
+      "200 €",
+      0.3
+     ],
+     [
+      "Hausse ratée",
+      "× 1,15 %",
+      1.1
+     ]
+    ],
+    "total": [
+     "Par mois",
+     "−2,30 €",
+     1.9
+    ]
+   }
+  },
+  {
+   "dit": "Sur un an, 27 euros 60 en moins.",
+   "affiche": "Sur un an, **27,60 €** en moins.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 27.6,
+    "prefixe": "−",
+    "suffixe": " €",
+    "legende": [
+     "par an, si la hausse",
+     "avait été de 1,15 %"
+    ],
+    "entier": false
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, ton aide ne baisse pas. Et un décret peut dégeler.",
+   "affiche": "Bon, ton aide **ne baisse pas**. Et un décret peut dégeler.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Ton APL ne baisse pas"
+     ],
+     [
+      true,
+      "Un décret peut dégeler"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, c'est un petit effort pour tout le monde. 101 millions d'économies.",
+   "affiche": "Pour le gouvernement, c'est un **petit effort** pour tout le monde. 101 M€ d'économies.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement (ministre du Logement)",
+    "lignes": [
+     "Un petit effort",
+     "pour tout le monde :",
+     "101 M€ d'économies."
+    ]
+   }
+  },
+  {
+   "dit": "Pour l'Unef, c'est catastrophique : le loyer pèse déjà lourd pour les étudiants.",
+   "affiche": "Pour l'UNEF, c'est **catastrophique** : le loyer pèse déjà lourd pour les étudiants.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "UNEF (syndicat étudiant)",
+    "lignes": [
+     "Catastrophique :",
+     "le loyer pèse déjà",
+     "lourd pour les étudiants."
+    ]
+   }
+  },
+  {
+   "dit": "Budget adopté le 18 décembre. Reste le Conseil constitutionnel.",
+   "affiche": "Budget adopté **le 18 décembre**. Reste le Conseil constitutionnel.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "18/12 · Conseil constitutionnel",
+    "suite": "À VALIDER",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
