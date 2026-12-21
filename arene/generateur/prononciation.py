@@ -17,7 +17,7 @@ RESPELL = {
     'TikTok': 'Tic Toc', 'Airbnb': 'Air-bi-enne-bi', 'Uber': 'Ubeur', 'Smic': 'Smic', 'SMIC': 'Smic',
     'CAF': 'Caf', 'URSSAF': 'Urssaf', 'UNEF': 'Unef', 'OTAN': 'Otan', 'ONU': 'Onu', 'ADEME': 'Adème',
     'ANAH': 'Ana', 'CROUS': 'Crousse', 'Sécu': 'Sécu', 'NUPES': 'Nupesse', 'COP': 'Cop',
-    'Unédic': 'Unédic', 'UNEDIC': 'Unédic', 'CNIL': 'Cnil', 'INSEE': 'Insé',
+    'Unédic': 'Unédic', 'UNEDIC': 'Unédic', 'CNIL': 'Cnil', 'INSEE': 'Insé', 'parking': 'parkingue', 'parkings': 'parkingues',
 }
 # Sigles qui se prononcent comme un mot (sinon : épelés lettre par lettre).
 SIGLES_MOTS = {'PACS', 'SAMU', 'SMUR', 'ZAD', 'ISF', 'IFI'}  # ISF/IFI : épelés aussi en vrai → retirés ci-dessous

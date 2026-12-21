@@ -1,0 +1,154 @@
+{
+ "slug": "si_parking-hopital",
+ "rubrique": "SI ÇA PASSE · SANTÉ",
+ "source": "Sources : NosParlementaires, JeChange, franceinfo, Sénat (17/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "20 € max",
+  "legende": "par jour au parking\nde l'hôpital public",
+  "tag": "SI LA LOI PASSE"
+ },
+ "phrases": [
+  {
+   "dit": "Si la loi passe, le parking de l'hôpital, c'est 20 euros maximum par jour.",
+   "affiche": "Si la loi passe, le parking de l'hôpital, c'est **20 € max** par jour.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Gratuit pour les patients hospitalisés, les soins répétés, et leurs accompagnants.",
+   "affiche": "Gratuit pour les patients **hospitalisés**, les soins répétés, et leurs accompagnants.",
+   "carte": {
+    "type": "checks",
+    "label": "GRATUIT SI LA LOI PASSE",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Patient hospitalisé"
+     ],
+     [
+      true,
+      "Soins répétés"
+     ],
+     [
+      true,
+      "Son accompagnant"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Tu rends visite à un proche ? Tu paies. Jusqu'à 36 euros 70 les 24 heures, selon le Sénat.",
+   "affiche": "Tu rends visite à un proche ? Tu paies. Jusqu'à **36,70 €** les 24 h, selon le Sénat.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : 24 H AU TARIF LE PLUS CHER",
+    "lignes": [
+     [
+      "Aujourd'hui",
+      "36,70 €",
+      0.3
+     ],
+     [
+      "Avec le plafond",
+      "20 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "Par jour",
+     "−16,70 €",
+     1.9
+    ]
+   }
+  },
+  {
+   "dit": "Concrètement, 16 euros 70 d'écart par jour. Et 100 euros maximum par mois.",
+   "affiche": "Concrètement, **16,70 €** d'écart par jour. Et 100 € max par mois.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 16.7,
+    "prefixe": "−",
+    "suffixe": " €",
+    "legende": [
+     "par jour, dans le parking",
+     "le plus cher relevé"
+    ],
+    "entier": false
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Le hic : les cliniques privées ne sont pas concernées.",
+   "affiche": "Le hic : les cliniques privées **ne sont pas concernées**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Visiteurs gratuits"
+     ],
+     [
+      false,
+      "Cliniques privées concernées"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour la rapporteure LR, les patients ne doivent pas payer le prix de leur maladie.",
+   "affiche": "Pour la rapporteure LR, les patients ne doivent pas **payer le prix de leur maladie**.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Rapporteure LR au Sénat",
+    "lignes": [
+     "Les patients ne",
+     "doivent pas payer le",
+     "prix de leur maladie."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les écologistes, le texte est désarmé : visiteurs et soignants paient toujours.",
+   "affiche": "Pour les écologistes, le texte est **désarmé** : visiteurs et soignants paient toujours.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Sénateurs écologistes",
+    "lignes": [
+     "Texte désarmé :",
+     "visiteurs et soignants",
+     "paient toujours."
+    ]
+   }
+  },
+  {
+   "dit": "Adopté au Sénat le 17 décembre. Retour à l'Assemblée.",
+   "affiche": "Adopté au Sénat **le 17 décembre**. Retour à l'Assemblée.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "SÉNAT",
+    "sous": "Adopté le 17/12 · retour à l'Assemblée",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
