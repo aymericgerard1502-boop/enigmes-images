@@ -1,0 +1,139 @@
+{
+ "slug": "si_taxe-lapin-sages",
+ "rubrique": "SI ÇA PASSE · SANTÉ",
+ "source": "Sources : AFP/MoneyVox, 20 Minutes, Boursorama (21/12), Service-Public",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−30 €",
+  "legende": "max pour un rendez-vous\nmédical raté",
+  "tag": "SI LES SAGES VALIDENT"
+ },
+ "phrases": [
+  {
+   "dit": "Si les Sages valident, un rendez-vous médical raté peut te coûter 30 euros.",
+   "affiche": "Si les Sages valident, un rendez-vous médical raté peut te coûter **30 €**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Tu ne viens pas, ou tu annules trop tard ? Le soignant peut te faire payer.",
+   "affiche": "Tu ne viens pas, ou tu annules trop tard ? Le soignant **peut te faire payer**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUE PRÉVOIT LA LOI",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Rendez-vous manqué"
+     ],
+     [
+      true,
+      "Annulé trop tard"
+     ],
+     [
+      true,
+      "Au choix du soignant"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Le plafond : le prix de la consultation. Chez un généraliste, 30 euros. Deux lapins ? 60 euros.",
+   "affiche": "Le plafond : le prix de la consultation. Chez un généraliste, 30 €. Deux lapins ? **60 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : GÉNÉRALISTE SECTEUR 1",
+    "lignes": [
+     [
+      "1er rendez-vous raté",
+      "30 €",
+      0.3
+     ],
+     [
+      "2e rendez-vous raté",
+      "30 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "Dans l'année",
+     "−60 €",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, un motif impérieux, ou tu es trop malade pour venir ? Pas de pénalité.",
+   "affiche": "Bon, un motif impérieux, ou tu es trop malade pour venir ? **Pas de pénalité**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Pénalité si motif impérieux"
+     ],
+     [
+      false,
+      "Pénalité obligatoire"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour les sénateurs centristes et LR, 27 millions de rendez-vous sont perdus chaque année.",
+   "affiche": "Pour les sénateurs centristes et LR, **27 millions** de rendez-vous sont perdus chaque année.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Sénateurs centristes et LR",
+    "lignes": [
+     "27 millions de",
+     "rendez-vous perdus",
+     "chaque année."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les députés PS et insoumis, ça peut dissuader les plus modestes de se soigner.",
+   "affiche": "Pour les députés PS et insoumis, ça peut **dissuader les plus modestes** de se soigner.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Députés PS et insoumis",
+    "lignes": [
+     "Ça peut dissuader",
+     "les plus modestes",
+     "de se soigner."
+    ]
+   }
+  },
+  {
+   "dit": "Voté le 18 décembre. Mais la gauche saisit le Conseil constitutionnel, qui l'avait censurée en 2025.",
+   "affiche": "Voté **le 18 décembre**. Mais la gauche saisit le Conseil constitutionnel, qui l'avait **censurée** en 2025.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "VOTÉ",
+    "sous": "18/12 · Conseil constitutionnel saisi",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
