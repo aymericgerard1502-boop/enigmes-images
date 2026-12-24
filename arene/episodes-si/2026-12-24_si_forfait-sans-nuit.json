@@ -1,0 +1,139 @@
+{
+ "slug": "si_forfait-sans-nuit",
+ "rubrique": "SI ÇA PASSE · SANTÉ",
+ "source": "Sources : AFP/MoneyVox (17/11, 01/12), JeChange (17/12), PolitiqueMatin (23/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "0 nuit",
+  "legende": "à l'hôpital, et un forfait\nà payer quand même",
+  "tag": "SI LES SAGES VALIDENT"
+ },
+ "phrases": [
+  {
+   "dit": "Si les Sages valident, même sans dormir à l'hôpital, tu paieras un forfait.",
+   "affiche": "Si les Sages valident, même sans dormir à l'hôpital, tu paieras **un forfait**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Tu es soigné à l'hôpital et tu rentres le soir même ? Un forfait s'ajoute.",
+   "affiche": "Tu es soigné à l'hôpital et tu rentres le soir même ? **Un forfait s'ajoute**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUE PRÉVOIT LA LOI",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Séjour sans nuit"
+     ],
+     [
+      true,
+      "Pas remboursé par la Sécu"
+     ],
+     [
+      true,
+      "Montant fixé par arrêté"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Avec une nuit, c'est déjà 23 euros par jour. Sans nuit ? Montant pas encore fixé.",
+   "affiche": "Avec une nuit, c'est déjà **23 €** par jour. Sans nuit ? Montant **pas encore fixé**.",
+   "carte": {
+    "type": "calcul",
+    "label": "LE FORFAIT HOSPITALIER",
+    "lignes": [
+     [
+      "Avec une nuit",
+      "23 €/jour",
+      0.3
+     ],
+     [
+      "Sans nuit, aujourd'hui",
+      "0 €",
+      1.1
+     ]
+    ],
+    "total": [
+     "Sans nuit, demain",
+     "À fixer",
+     1.9
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, ta mutuelle responsable devra le rembourser. Sans mutuelle, c'est pour toi.",
+   "affiche": "Bon, ta mutuelle responsable devra le rembourser. **Sans mutuelle, c'est pour toi**.",
+   "carte": {
+    "type": "checks",
+    "label": "QUI PAIE ?",
+    "pas": 0.8,
+    "lignes": [
+     [
+      true,
+      "Mutuelle responsable"
+     ],
+     [
+      false,
+      "Sans mutuelle : toi"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, même sans nuit, l'hôpital mobilise ses moyens.",
+   "affiche": "Pour le gouvernement, même sans nuit, l'hôpital **mobilise ses moyens**.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Même sans nuit,",
+     "l'hôpital mobilise",
+     "ses moyens."
+    ]
+   }
+  },
+  {
+   "dit": "Pour France Assos Santé, au final, ce sont les patients qui paient.",
+   "affiche": "Pour France Assos Santé, au final, **ce sont les patients qui paient**.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "France Assos Santé",
+    "lignes": [
+     "Au final,",
+     "ce sont les patients",
+     "qui paient."
+    ]
+   }
+  },
+  {
+   "dit": "Voté le 18 décembre. Mais la gauche a saisi le Conseil constitutionnel.",
+   "affiche": "Voté **le 18 décembre**. Mais la gauche a saisi le **Conseil constitutionnel**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "VOTÉ",
+    "sous": "18/12 · Conseil constitutionnel saisi",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
