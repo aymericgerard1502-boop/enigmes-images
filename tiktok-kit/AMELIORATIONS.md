@@ -102,6 +102,12 @@ Programmation : jours 21 à 24 ajoutés le 16/12 (21/12 18:38, 22/12 18:14, 23/1
 Point d'attention : la légende du jour 24 promet « réponse au début de la prochaine vidéo » → il faut publier au moins une vidéo après le 24 (révélation du coupable du jour 24).
 Proposé à Aymeric le 16/12 : vague 6 du 26 au 30/12 avec La Nuit de l'Ankou (ambiance brume/bougies/légendes bretonnes, choix A/B/C conservé, commentaire épinglé), la 1re vidéo ouvrant sur la réponse du jour 24. Par défaut sans réponse le 22/12 : une seule vidéo de révélation le 25 ou 26/12, puis pause.
 
+#### Point du 24/12 (jours 15 à 23 ; passage prévu le 22/12, fait le 24/12)
+Vues 221 · 243 · **767 · 760 · 768 · 732 · 702 · 647** · 596 (jour 23, publié la veille). Jours 17 à 22 : **~730 par vidéo**, niveau de la vague 2 et ~3× les jours 5 à 10. Temps moyen 2,7 · 3,6 · 2,8 · 2,7 · 3,6 · 3,3 · 3,5 · 2,7 · 3,0 s. Likes 2 · 4 · 9 · 9 · 8 · 10 · 7 · 2 · 5. Commentaires : 1 (j18), 2 (j19), 1 (j20) ; 6 partages (j20).
+Lecture : la diffusion a franchi un palier à partir du jour 17 et s'y maintient ; les commentaires arrivent enfin (4 en une semaine). Le temps moyen reste bas (~3 s) : la hausse vient de la distribution, pas de la rétention. Ça plaide pour continuer après le 24 plutôt que la pause.
+Aymeric n'a pas répondu à la proposition du 16/12 → solution par défaut : vidéo de révélation du jour 24 (Bertille, raisonnement en 3 étapes sur le plan), nouveau script `generateur/revelation.py`, programmée le 25/12. Pas d'autre publication programmée en attendant sa décision.
+Rendu : l'environnement de voix avait été effacé (réinstallé : Chatterbox, Whisper, voix de référence). 1er rendu : un mot parasite (« NL ») dans la phrase de révélation ; 2e rendu (graine 21) pire ; 3e rendu à la graine par défaut avec la phrase reformulée (« C'était donc Bertille ! ⏸ Bertille était dans la bibliothèque avec l'étoile du sapin. »).
+
 ### Audience (TikTok Studio, 20/11)
 90-93 % de femmes ; ~78 % de 18-34 ans (18-24 : 41-45 % ; 25-34 : 33-36 %) ; ~90 % en France. 100 % de non-abonnées, 89 % de nouvelles spectatrices : personne ne revient ni ne s'abonne.
 Persona cible : femmes de 16 à 35 ans qui aiment le mystère, l'horreur douce et le paranormal. Voix : féminine, posée, conteuse, légèrement chuchotée.
