@@ -1,0 +1,144 @@
+{
+ "slug": "si_indemnites-rupture",
+ "rubrique": "SI ÇA PASSE · TRAVAIL",
+ "source": "Sources : Selectra (18/12), LCP (15/12), NosParlementaires (22/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−1 313 €",
+  "legende": "d'impôt sur une indemnité\nde départ de 60 000 €",
+  "tag": "SI LES SAGES VALIDENT"
+ },
+ "phrases": [
+  {
+   "dit": "Si les Sages valident, une indemnité de départ de 60 000 euros, c'est 1 313 euros d'impot en plus.",
+   "affiche": "Si les Sages valident, une indemnité de départ de 60 000 €, c'est **1 313 € d'impôt** en plus.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "Licenciement ou rupture conventionnelle : exonéré seulement jusqu'à 48 060 euros.",
+   "affiche": "Licenciement ou rupture conventionnelle : exonéré seulement jusqu'à **48 060 €**.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUE PRÉVOIT LA LOI",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Exonéré jusqu'à 48 060 €"
+     ],
+     [
+      true,
+      "Au-delà : impôt sur le revenu"
+     ],
+     [
+      true,
+      "Dès les sommes de 2026"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Sur 60 000 euros, près de 12 000 deviennent imposables. À 11 %, ça fait 1 313 euros.",
+   "affiche": "Sur 60 000 €, **11 940 €** deviennent imposables. Tranche à 11 % : **1 313 €**.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : 60 000 €, TRANCHE 11 %",
+    "lignes": [
+     [
+      "Indemnité",
+      "60 000 €",
+      0.3
+     ],
+     [
+      "Part exonérée",
+      "48 060 €",
+      1.0
+     ],
+     [
+      "Part imposable",
+      "11 940 €",
+      1.7
+     ]
+    ],
+    "total": [
+     "Impôt en plus",
+     "1 313 €",
+     2.4
+    ]
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, sous 48 060 euros, rien ne change. Le cas de 95 % des salariés, selon le gouvernement.",
+   "affiche": "Bon, sous 48 060 €, **rien ne change**. Le cas de **95 % des salariés**, selon le gouvernement.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.8,
+    "lignes": [
+     [
+      true,
+      "Moins de 48 060 € : exonéré"
+     ],
+     [
+      true,
+      "95 % des salariés"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, le système actuel favorise les mieux payés.",
+   "affiche": "Pour le gouvernement, le système actuel **favorise les mieux payés**.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Le système actuel",
+     "favorise les salariés",
+     "les mieux payés."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les députés d'Attal, c'est un impot rétroactif.",
+   "affiche": "Pour les députés d'Attal, c'est **un impôt rétroactif**.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Députés EPR",
+    "lignes": [
+     "Un impôt rétroactif :",
+     "on change les règles",
+     "après coup."
+    ]
+   }
+  },
+  {
+   "dit": "Voté le 18 décembre. Mais même le Premier ministre a saisi le Conseil constitutionnel.",
+   "affiche": "Voté **le 18 décembre**. Mais même le Premier ministre a saisi le **Conseil constitutionnel**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "VOTÉ",
+    "sous": "18/12 · Conseil constitutionnel saisi",
+    "suite": "RIEN DE DÉFINITIF",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
