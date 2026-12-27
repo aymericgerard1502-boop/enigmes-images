@@ -1,0 +1,165 @@
+{
+ "slug": "si_parking-passage-pieton",
+ "rubrique": "SI ÇA PASSE · TRANSPORTS",
+ "source": "Sources : NosParlementaires (27/12), Kohen Avocats (30/11), Onepark, Chacun sa route (17/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−135 €",
+  "legende": "si tu te gares 5 m\navant un passage piéton",
+  "tag": "LOI · 1er JANVIER"
+ },
+ "phrases": [
+  {
+   "dit": "C'est la loi : dès le premier janvier, te garer juste avant un passage piéton, c'est 135 euros.",
+   "affiche": "C'est la loi : dès le 1er janvier, te garer juste avant un passage piéton, c'est **135 €**.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "La règle : plus de place dans les 5 mètres avant le passage.",
+   "affiche": "La règle : plus de place dans les **5 mètres** avant le passage.",
+   "carte": {
+    "type": "checks",
+    "label": "DÈS LE 1er JANVIER 2027",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Voiture 5 m avant le passage"
+     ],
+     [
+      true,
+      "Vélos et trottinettes"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Le hic : une place encore peinte ne te protège plus.",
+   "affiche": "Le hic : une place **encore peinte** ne te protège plus.",
+   "carte": {
+    "type": "checks",
+    "label": "PLACE ENCORE PEINTE ?",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Ne te protège plus"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Concrètement ? 90 euros si tu paies vite, 375 si tu traînes.",
+   "affiche": "Concrètement ? **90 €** si tu paies vite, 375 € si tu traînes.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : UNE AMENDE DE 4e CLASSE",
+    "lignes": [
+     [
+      "Payée vite",
+      "90 €",
+      0.3
+     ],
+     [
+      "En retard",
+      "375 €",
+      1.0
+     ]
+    ],
+    "total": [
+     "Normal",
+     "135 €",
+     1.7
+    ]
+   }
+  },
+  {
+   "dit": "Donc 135 euros. Et la fourrière est possible.",
+   "affiche": "Donc **135 €**. Et la fourrière est possible.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 135,
+    "prefixe": "−",
+    "suffixe": " €",
+    "legende": [
+     "par amende, pour une voiture",
+     "garée 5 m avant le passage"
+    ],
+    "entier": true
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, pas de point retiré. Et après le passage, c'est permis.",
+   "affiche": "Bon, **pas de point** retiré. Et après le passage, c'est permis.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Pas de point retiré"
+     ],
+     [
+      true,
+      "Place après le passage : OK"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour les auteurs de la loi : un piéton caché par une voiture, on ne le voit pas.",
+   "affiche": "Pour les auteurs de la loi : un piéton **caché** par une voiture, on ne le voit pas.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Loi Mobilités (sénateur LR D. Mandelli)",
+    "lignes": [
+     "Mieux voir le piéton :",
+     "caché par une voiture,",
+     "on ne le voit pas."
+    ]
+   }
+  },
+  {
+   "dit": "Pour des élus locaux, les travaux coûtent cher. Des communes vont supprimer des passages.",
+   "affiche": "Pour des élus locaux, les travaux **coûtent cher**. Des communes vont supprimer des passages.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Élus locaux (sénateur UC Ludovic Haye)",
+    "lignes": [
+     "Travaux coûteux :",
+     "des communes vont",
+     "supprimer des passages."
+    ]
+   }
+  },
+  {
+   "dit": "Loi de 2019. Les mairies avaient jusqu'au 31 décembre.",
+   "affiche": "Loi de 2019. Les mairies avaient jusqu'au **31 décembre**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "VOTÉ",
+    "sous": "2019 · loi Mobilités",
+    "suite": "1er JANVIER 2027",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
