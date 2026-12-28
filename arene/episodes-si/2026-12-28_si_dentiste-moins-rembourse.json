@@ -1,0 +1,150 @@
+{
+ "slug": "si_dentiste-moins-rembourse",
+ "rubrique": "SI ÇA PASSE · SANTÉ",
+ "source": "Sources : Vidal (22/12), Assurland (21/12), L'Express (19/12), Je Simule (ameli)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−10,40 €",
+  "legende": "remboursés en moins\npour une molaire dévitalisée",
+  "tag": "ARRÊTÉ · 1er JANVIER"
+ },
+ "phrases": [
+  {
+   "dit": "C'est acté : dès janvier, soigner ta molaire, c'est 10 euros 40 de moins remboursés par la Sécu.",
+   "affiche": "C'est acté : dès janvier, soigner ta molaire, c'est **10,40 €** de moins remboursés par la Sécu.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "La règle : chez le dentiste, la Sécu passe de 60 à 50 pour cent.",
+   "affiche": "La règle : chez le dentiste, la Sécu passe de 60 à **50 %**.",
+   "carte": {
+    "type": "checks",
+    "label": "PART DE LA SÉCU AU 1er JANVIER",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Dentiste : 60 % → 50 %"
+     ],
+     [
+      false,
+      "Médicaments : 30 % → 15 %"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Une molaire dévitalisée, c'est 104 euros au tarif de la Sécu.",
+   "affiche": "Concrètement ? Une molaire dévitalisée, c'est **104 €** au tarif de la Sécu.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : TARIF SÉCU, SANS DÉPASSEMENT",
+    "lignes": [
+     [
+      "Tarif de base",
+      "104 €",
+      0.3
+     ],
+     [
+      "Sécu avant",
+      "62,40 €",
+      1.0
+     ]
+    ],
+    "total": [
+     "Sécu après",
+     "52 €",
+     1.7
+    ]
+   }
+  },
+  {
+   "dit": "Donc 10 euros 40 de moins. Avec une mutuelle, en principe elle paie. Sinon, c'est toi.",
+   "affiche": "Donc **10,40 €** de moins. Avec une mutuelle, en principe elle paie. Sinon, c'est **toi**.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 10.4,
+    "prefixe": "−",
+    "suffixe": " €",
+    "legende": [
+     "remboursés par la Sécu,",
+     "pour une molaire dévitalisée"
+    ],
+    "entier": false
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, le 100 % Santé ne bouge pas. Le généraliste non plus.",
+   "affiche": "Bon, le **100 % Santé** ne bouge pas. Le généraliste non plus.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Panier 100 % Santé"
+     ],
+     [
+      true,
+      "Généraliste : 70 %"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, il faut financer les médicaments innovants : près de 16 milliards en 2027.",
+   "affiche": "Pour le gouvernement, il faut financer les médicaments **innovants** : près de 16 Md€ en 2027.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Financer l'innovation :",
+     "près de 16 Md€ pour les",
+     "nouveaux médicaments."
+    ]
+   }
+  },
+  {
+   "dit": "Pour la Mutualité française, c'est un simple transfert : un milliard et demi passe aux mutuelles.",
+   "affiche": "Pour la Mutualité française, c'est un simple **transfert** : 1,5 Md€ passe aux mutuelles.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Mutualité française",
+    "lignes": [
+     "Un simple transfert :",
+     "1,5 Md€ de la Sécu",
+     "vers les mutuelles."
+    ]
+   }
+  },
+  {
+   "dit": "Pas de vote : c'est un arrêté, publié le 19 décembre.",
+   "affiche": "Pas de vote : c'est un **arrêté**, publié le 19 décembre.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "PUBLIÉ",
+    "sous": "Arrêté du 18/12 · JO du 19/12",
+    "suite": "1er JANVIER 2027",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
