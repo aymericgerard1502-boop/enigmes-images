@@ -42,6 +42,30 @@ VIDEOS = {
                ("page-027.png", "Un billet doux à décrypter"),
                ("page-009.png", "Douze suspects, un seul coupable")],
         fin="L'idée cadeau Saint-Valentin si ta moitié adore les enquêtes"),
+    "t7_fleurs": dict(livre="t7",
+        accroche="Cette année, offre-lui une enquête, pas des fleurs.",
+        pages=[("page-003.png", "Une dédicace à écrire avant de l'offrir"),
+               (("page-032.png", "page-033.png"), "Toi d'un côté, ta moitié de l'autre"),
+               ("page-104.png", "Des messages codés à déchiffrer ensemble"),
+               ("page-015.png", "Un tableau pour suivre l'enquête à deux"),
+               ("page-027.png", "Et un cœur volé à retrouver")],
+        fin="Un cadeau de Saint-Valentin qui se partage"),
+    "t7_village": dict(livre="t7",
+        accroche="Il existe un village qui s'appelle Saint-Valentin. On y a volé un cœur.",
+        pages=[("page-016.png", "Le village des amoureux, dans l'Indre"),
+               ("page-027.png", "Un billet doux qui n'aurait jamais dû être lu"),
+               ("page-009.png", "Douze suspects à interroger"),
+               (("page-032.png", "page-033.png"), "Deux dossiers d'indices, un par joueur"),
+               ("page-003.png", "Une page « Pour toi » à remplir")],
+        fin="Une enquête à résoudre à deux pour la Saint-Valentin"),
+    "t6_famille": dict(livre="t6",
+        accroche="L'activité parfaite pour la galette de dimanche.",
+        pages=[("page-003.png", "On note d'abord qui a eu la fève"),
+               ("page-008.png", "Puis on ouvre la lettre de Gwenaëlle"),
+               ("page-016.png", "On explore le faubourg Saint-Antoine"),
+               ("page-020.png", "On lit les SMS des témoins"),
+               ("page-180.png", "Et la recette de la galette en bonus")],
+        fin="Seul, à deux ou en famille, pendant tout le mois de janvier"),
 }
 
 
@@ -156,15 +180,20 @@ def build(cle, out):
 
     # accroche (texte, mot à mot dès l'image 1)
     mots = V["accroche"].split()
+    def taille(txt, t0, nmax):            # police réduite jusqu'à tenir en nmax lignes
+        d0 = ImageDraw.Draw(L()); t = t0
+        while len(lignes(d0, txt, F("Caladea-Bold.ttf", t), 940)) > nmax and t > 56: t -= 4
+        return F("Caladea-Bold.ttf", t)
+    f_acc = taille(V["accroche"], 104, 3)
     def calque_accroche(n):
         lay = L(); d = ImageDraw.Draw(lay)
-        texte_centre(d, " ".join(mots[:n]), F("Caladea-Bold.ttf", 104), 170, B["accent"], 940, stroke=6, interligne=1.08)
+        texte_centre(d, " ".join(mots[:n]), f_acc, 170, B["accent"], 940, stroke=6, interligne=1.08)
         return lay
     acc = {n: calque_accroche(n) for n in range(1, len(mots) + 1)}
     t_mot = 1.1 / len(mots)
     puces = [puce(leg, 200, B["accent"]) for _, leg in pages]
     fin = L(); d = ImageDraw.Draw(fin)
-    y = texte_centre(d, V["fin"], F("Caladea-Bold.ttf", 76), 165, WHITE, 940, stroke=5)
+    y = texte_centre(d, V["fin"], taille(V["fin"], 76, 2), 165, WHITE, 940, stroke=5)
     finbtn = puce(f"Cherche « {B['titre']} » sur Amazon", 1330, B["accent"])
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
