@@ -1,5 +1,11 @@
 # Maël Kerjean (TikTok) — amélioration continue par vagues (méthode kaizen)
 
+> **Changement de rôle (décision d'Aymeric, 30/12), à partir de la vague 7 : @maelkerjean devient la VITRINE DES LIVRES.**
+> - Chaque vidéo est centrée sur un livre : le livre comme objet, idées cadeaux, ambiance d'une région ou d'une saison, Rose et Sardine. On mesure : visites du profil et ventes.
+> - Plus aucune vidéo d'énigme pure ici (calendrier, choix A/B/C) : ce format part sur @bugcerebral1 (autre discussion). Ne jamais publier une vidéo identique ou presque à une vidéo de @bugcerebral1.
+> - La vague 6 (Ankou, 2 → 6/01) reste telle que programmée. Bilan du 9/01 : mesurer, ne pas recommander l'arrêt de TikTok ; on enchaîne sur la vague 7 quel que soit le résultat.
+> - Règles permanentes : ne jamais retoucher ni republier une vidéo publiée ; ne jamais mentionner l'IA ; aucun prix dans les vidéos.
+
 Principe : **un seul changement par vague**. Une vague = 5 à 6 vidéos consécutives (une vidéo isolée varie trop pour conclure). Le lendemain de la fin d'une vague : bilan chiffré comparé à la vague précédente, puis Aymeric décide : on garde le changement, on l'annule ou on l'ajuste. Seule la vague suivante change quelque chose. On ne modifie et ne republie jamais une vidéo déjà publiée.
 
 Objectif : se rapprocher, vague après vague, des spectateurs qui aiment les énigmes et achètent des livres-jeux (adultes, amateurs de Cluedo / d'enquêtes, cadeaux de Noël).
@@ -114,8 +120,8 @@ Persona cible : femmes de 16 à 35 ans qui aiment le mystère, l'horreur douce e
 Priorité : donner une raison de s'abonner → calendrier de l'Avent en direct du 1er au 24 décembre (une énigme du Train des Neiges par jour, « Jour X/24 », réponse de la veille au début de chaque vidéo). Énigmes 7 à 24 à reprendre du livre (PDF intérieur demandé à Aymeric le 20/11).
 Ordre : nouvelle voix → calendrier de l'Avent dès le 1er décembre (avec le choix A/B/C si prêt) → reste de la liste.
 
-## Liste d'attente (une idée par vague, dans cet ordre sauf décision contraire)
-1. **Vague 6 (ajouté le 20/11)** : question en choix A/B/C (les 3 suspects affichés, « Tape A, B ou C ») ; commentaire épinglé par le compte ; ambiance un peu plus sombre (brume, bougies, légendes bretonnes), cohérente avec le persona.
+## Liste d'attente — ABANDONNÉE le 30/12 (changement de rôle du compte, voir en tête)
+1. ~~Vague 6 (ajouté le 20/11) : question en choix A/B/C ; commentaire épinglé par le compte ; ambiance un peu plus sombre~~ → abandonné (le format énigme part sur @bugcerebral1).
 2. Décembre : calendrier de l'Avent en direct (1 énigme du Train des Neiges par jour, du 1er au 24, « Jour X/24 », réponse de la veille en ouverture) — prioritaire, voir plus haut.
 3. Réponse en vidéo le lendemain (début de la vidéo suivante : « Hier, c'était Jacques ! »), pour fidéliser (inclus dans le calendrier de l'Avent).
 4. Série numérotée « L'enquête du jour n° X » avec Rose et Sardine comme fil rouge.
@@ -132,4 +138,14 @@ Proposé : vague 6 = refonte des 3 premières secondes uniquement (mystère conc
 ### Vague 6 — les 3 premières secondes (validée par Aymeric le 30/12)
 Changement unique : l'ouverture. Mystère concret affiché mot à mot dès l'image 1 (`ACCROCHES` dans `tiktok_video.py`, option `--vague6`), question posée à ~1,5 s, suspects A/B/C visibles d'emblée, zoom lent + brume + bougies, voix sans blanc initial. Supprimés : écran défi fixe, « Hier, c'était X » (passé dans la légende), récit d'ouverture. Décor dédié `scene_ankou` (manoir breton la nuit) au lieu du décor du train, car il fait partie de ce qu'on voit à l'ouverture.
 Programmation : Ankou 5 (2/01 18:42), 2 (3/01 18:07), 3 (4/01 19:16), 9 (5/01 18:29), 8 (6/01 18:53). Durées 41 à 49 s. Vérifié : transcriptions Whisper conformes (les prénoms bretons sont mal orthographiés par Whisper seulement), tailles publiques = locales.
-Mesure (le 9/01) : temps moyen visionné ; objectif ≥ 4,5 s (contre ~3,1 s sur les jours 17 à 23 de l'Avent). Si atteint → vague 7 : raccourcir. Sinon → recommander l'arrêt de TikTok et l'effort sur Amazon.
+Mesure (le 9/01) : temps moyen visionné ; objectif ≥ 4,5 s (contre ~3,1 s sur les jours 17 à 23 de l'Avent). ~~Si atteint → raccourcir ; sinon → arrêt de TikTok~~ → remplacé le 30/12 : quel que soit le résultat, on passe à la vague 7.
+
+### Vague 7 — « le livre d'abord » (à partir du ~7/01, dès que les livres sont en ligne)
+- Livres : « Le Cœur volé de Saint-Valentin » (tome 7, à résoudre à deux, page de dédicace ; jusqu'au 12/02) — **prioritaire** ; « La Fève d'or » (tome 6, galette des rois ; jusqu'à fin janvier). Statut KDP au 30/12 : tome 7 en validation (~2/01), tome 6 créé le 3/01 (en vente ~5-6/01).
+- 2 premières secondes : couverture ou livre ouvert + accroche cadeau en texte (« L'idée cadeau Saint-Valentin si ta moitié adore les enquêtes 🔍 », « POV : tu offres une enquête à résoudre à deux », « Cette année, la fève cache un meurtre »).
+- Contenu : feuilleter les pages intérieures (documents, plans, fiches suspects) ; principe du jeu à deux (tome 7) ; page « Qui a eu la fève ? » (tome 6). Aucune énigme à résoudre.
+- Bandeau permanent : titre exact + « sur Amazon · Maël Kerjean ».
+- Légende avec appel à l'action clair ; pour chaque vidéo, donner à Aymeric le texte du commentaire à épingler (il l'épingle lui-même).
+- **Sans voix** (texte + musique) : TikTok exige l'étiquette IA pour tout contenu généré par IA contenant un audio réaliste ; une voix de synthèse naturelle y entre.
+- Rythme : une vidéo par jour ; recharges Buffer (10 posts programmés au maximum).
+- Besoin : PDF intérieurs + couvertures des tomes 6 et 7 (produits dans la discussion « KDP »).
