@@ -6,7 +6,8 @@ Indicateurs suivis : vues, temps de visionnage moyen, % de visionnage complet, p
 
 ## Réglages validés (appliqués à toutes les vidéos)
 - Format « Si ça passe » : voix off Tom (Piper fr_FR-tom-medium, vitesse 0.88), arbitre narrateur, sous-titres mot à mot, cartes animées, un argument POUR et un CONTRE.
-- Accroche entière visible dès la première image (miniature).
+- Ouverture « choc » : chiffre en jeu énorme dès l'image 0 avec bandeau (« SI LA LOI PASSE »…), sifflet et impact, accroche écrite mot à mot (vague 3, gardée par Aymeric le 30/12).
+- Voix off de qualité : prononciation.py jusqu'à zéro alerte, pauses naturelles, traitement studio (vague 3, gardée par Aymeric le 30/12).
 - Heure de publication aléatoire entre 12h et 21h30. Rythme : depuis le 1/12/2026, 20 vidéos par mois réparties régulièrement (≈ 2 jours sur 3), uniquement via Metricool, plus aucune publication manuelle (décision d'Aymeric le 30/11). Une vague = 5 vidéos, donc environ une semaine.
 - Durée 30-40 s, jamais plus de 45 s (vague 1, validée par Aymeric le 09/11).
 - Cible 18-30 ans, angle « ton argent, ta vie » (vague 2, gardée par Aymeric le 18/11).
@@ -48,7 +49,17 @@ Bilan Metricool envoyé à Aymeric le 24/11 (vues · likes · commentaires · pa
 **Bilan du 30/12 (Metricool, 22 vidéos stabilisées du 20/11 au 25/12, vues · likes · partages) :** médiane 720 vues (vague 2 : 771), 5,4 likes et 0,1 partage en moyenne hors exception, abonnés 2 131 → 2 128. Les deux changements de la vague 3 n'ont pas fait bouger les vues. Temps de visionnage et décrochage toujours inconnus (chiffres TikTok Studio jamais reçus).
 **Exception : 08/12 pass Culture, 8 077 vues · 109 likes · 11 commentaires · 52 partages** (10 fois la normale), sans aucun abonné gagné. Ce qui la distingue : un objet que tous les 18-30 ans connaissent et possèdent (« le pass Culture de tes 18 ans »), une perte nette et simple (150 € → 0), un sujet très relayé dans les médias la veille. Les sujets fiscaux techniques (TSCA, CSG, indemnités de rupture) restent à ~700. Prudence : une seule vidéo, ça peut être de la chance.
 Chiffres TikTok Studio du pass Culture (fournis le 30/12) : 8 107 vues · 7 200 spectateurs (96 % nouveaux, 100 % non abonnés) · 10,9 s de visionnage moyen (vs 5,5-7,2 s avant) · 3,69 % jusqu'au bout (vs 1,2-2 %) · 14 enregistrements · 0 abonné · public à 68 % féminin · pic de likes à 0:00 (17 % des likes sur le chiffre d'ouverture). Le sujet retient deux fois mieux, l'objectif de plus de 8 s est atteint sur cette vidéo. Seuls ~4 % voient la fin, donc un appel à s'abonner placé à la fin ne toucherait presque personne.
-Suggestion de Claude pour la vague 4 : choisir uniquement des sujets qui touchent un objet du quotidien des 18-30 ans, nommé dans le choc (pass Culture, APL, bourse, repas Crous, permis, ticket resto, forfait, abonnement…), avec une perte ou un gain simple. En attente de la décision d'Aymeric ; la tâche continue avec les réglages actuels.
+**Décision d'Aymeric (30/12) :** on garde l'ouverture choc et la nouvelle voix, et on lance la vague 4 proposée par Claude.
+
+### Vague 4 — EN COURS (31/12 → 07/01, lancée par Aymeric le 30/12)
+**Changement unique : le sujet porte sur un objet du quotidien des 18-30 ans, nommé dès l'ouverture.** Modèle : pass Culture du 08/12 (10,9 s de visionnage, 52 partages).
+- Test avant de choisir : en une seconde, un 18-30 ans peut-il se dire « j'en ai un », « j'y ai droit » ou « je paie ça » ? Sinon, on écarte le sujet.
+- Exemples d'objets : pass Culture, APL, bourse, repas ou logement Crous, frais de fac, Parcoursup, permis et code, pass Navigo et abonnements de transport, carte Avantage SNCF, ticket resto, forfait mobile et box, abonnements streaming, Smic et premier salaire, prime d'activité, job étudiant, apprentissage, loyer, caution et garant (Visale), mutuelle, consultation chez le médecin, essence, contrôle technique, amendes.
+- L'objet est nommé dans la légende du `choc` avec « ton », « ta » ou « tes » (« le pass Culture de tes 18 ans », « ton repas Crous », « ton forfait mobile »), et l'effet se comprend en une seconde (une perte ou un coût de préférence, règle de sécurité modération inchangée).
+- On écarte les sujets fiscaux abstraits (taxes techniques, CSG, niches, indemnités, droits de succession) et les sujets qui concernent surtout une autre génération, même racontés « à travers tes grands-parents ».
+- Si l'actualité des 7 derniers jours n'offre aucun sujet de ce type : élargir à 14 jours, ou prendre une mesure qui entre en vigueur ce mois-ci (début janvier : beaucoup de changements au 1er janvier). Toujours vérifier le statut au jour même.
+Hypothèse : temps de visionnage moyen > 8 s et vues au-dessus de 1 000 en médiane, plus de partages.
+Vidéos de la vague (jours de publication) : 31/12, 02/01, 04/01, 05/01, 07/01. Bilan le 08/01, avec les chiffres TikTok Studio de 2 ou 3 vidéos.
 
 ## Liste d'attente (une idée par vague, dans cet ordre sauf décision contraire)
 1. Appel à s'abonner placé tôt (vers 3-5 s, pas à la fin : seuls ~4 % voient la fin) : « Abonne-toi : chaque jour, une mesure passe au calcul. »
