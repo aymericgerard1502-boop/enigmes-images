@@ -122,3 +122,9 @@ Ordre : nouvelle voix → calendrier de l'Avent dès le 1er décembre (avec le c
 5. ~~Voix plus rapide ou autre voix~~ → priorité avant la vague 5 (test à l'aveugle).
 6. ~~Vidéo plus courte (≤ 30 s)~~ → vague 3, non concluant.
 7. ~~Accroche tournée vers le spectateur~~ → vague 4.
+
+#### Bilan du 30/12 (fin du calendrier)
+Jours 17 à 23 : ~730 vues, 3,1 s, ~7 likes. Jour 24 (réveillon) : 341 vues, 2,4 s. Révélation du 25/12 : 702 vues, 2,6 s, 5 likes, 0 commentaire.
+Abonnés : **29**, comme au 18/11 (Aymeric, 30/12) → aucun abonné gagné en 6 semaines malgré ~15 000 vues. Ventes KDP depuis le lancement : 3 (Ankou sur Amazon.de le 18/11, Vendanges tardives en France en décembre, le 2-en-1 « Deux enquêtes de Noël » le 29/12), ~13 € de redevances ; aucune n'est attribuable avec certitude à TikTok.
+Diagnostic : les 5 premières secondes sont un écran fixe (défi générique + « Hier : c'était X »), le mystère n'arrive qu'à ~10 s et la question à la fin ; les spectateurs partent à ~3 s.
+Proposé : vague 6 = refonte des 3 premières secondes uniquement (mystère concret dès l'image 1, question + suspects immédiats, mouvement, voix sans blanc, « Hier » déplacé à la fin), 5 énigmes de La Nuit de l'Ankou du 2 au 6/01. Objectif : temps moyen ≥ 4,5 s. Si échec, recommandation : arrêter TikTok et concentrer l'effort sur Amazon.
