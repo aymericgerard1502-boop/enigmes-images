@@ -1,0 +1,150 @@
+{
+ "slug": "si_contribution-emeutes",
+ "rubrique": "SI ÇA PASSE · LOGEMENT",
+ "source": "Sources : NosParlementaires, JeChange, France Épargne (27-28/12), JO du 27/12",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+3,20 €",
+  "legende": "par an sur l'assurance\nd'un studio",
+  "tag": "ARRÊTÉ · 1er JANVIER"
+ },
+ "phrases": [
+  {
+   "dit": "C'est acté : dès janvier, assurer ton studio peut coûter 3 euros 20 de plus par an.",
+   "affiche": "C'est acté : dès janvier, assurer ton studio peut coûter **3,20 €** de plus par an.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "La règle : 0,8 pour cent contre les émeutes, et 2 euros de taxe attentat en plus.",
+   "affiche": "La règle : **0,8 %** contre les émeutes, et **2 €** de taxe attentat en plus.",
+   "carte": {
+    "type": "checks",
+    "label": "TON ASSURANCE AU 1er JANVIER",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Contribution émeutes : 0,8 %"
+     ],
+     [
+      false,
+      "Taxe attentat : 6,50 € → 8,50 €"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Studio assuré 150 euros par an : 1 euro 20, plus 2 euros.",
+   "affiche": "Concrètement ? Studio assuré **150 €** par an : 1,20 €, plus 2 €.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : STUDIO À 150 €/AN",
+    "lignes": [
+     [
+      "Émeutes (0,8 %)",
+      "+1,20 €",
+      0.3
+     ],
+     [
+      "Taxe attentat",
+      "+2 €",
+      1.0
+     ]
+    ],
+    "total": [
+     "Total par an",
+     "+3,20 €",
+     1.7
+    ]
+   }
+  },
+  {
+   "dit": "Total : 3 euros 20 par an, si ton assureur répercute tout.",
+   "affiche": "Total : **3,20 €** par an, si ton assureur répercute tout.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 3.2,
+    "prefixe": "+",
+    "suffixe": " €",
+    "legende": [
+     "par an,",
+     "pour un studio assuré 150 €"
+    ],
+    "entier": false
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, l'auto au tiers n'est pas concernée par les émeutes.",
+   "affiche": "Bon, l'auto **au tiers** n'est pas concernée par les émeutes.",
+   "carte": {
+    "type": "checks",
+    "label": "À SAVOIR",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Auto au tiers : pas concernée"
+     ],
+     [
+      true,
+      "Répercussion : pas obligatoire"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement et le Sénat, c'est de la solidarité : tout va au fonds émeutes.",
+   "affiche": "Pour le gouvernement et le Sénat, c'est de la **solidarité** : tout va au fonds émeutes.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement · Sénat",
+    "lignes": [
+     "Solidarité des assurés :",
+     "l'État ne garde rien,",
+     "tout va au fonds émeutes."
+    ]
+   }
+  },
+  {
+   "dit": "Pour le RN, LR et le MoDem, les assurés paient à la place des casseurs.",
+   "affiche": "Pour le RN, LR et le MoDem, les **assurés** paient à la place des casseurs.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "RN, LR, MoDem, Horizons",
+    "lignes": [
+     "Les assurés paient",
+     "à la place",
+     "des casseurs."
+    ]
+   }
+  },
+  {
+   "dit": "Passé au quarante-neuf trois. Pas de vote des députés. Taux publié le 27 décembre.",
+   "affiche": "Passé au **49.3**. Pas de vote des députés. Taux publié le 27 décembre.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "PUBLIÉ",
+    "sous": "Arrêté du 22/12 · JO du 27/12",
+    "suite": "1er JANVIER 2027",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
