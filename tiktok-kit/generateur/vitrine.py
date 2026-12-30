@@ -20,7 +20,8 @@ SR = T.SR
 NAVY, NAVY2, CREAM = (9, 14, 40), (20, 30, 70), (250, 246, 236)
 
 LIVRES = {
-    "t6": dict(titre="La Fève d'or", dossier="t6", fond=(NAVY, NAVY2), accent=GOLD),
+    "t6": dict(titre="La Fève d'or", dossier="t6", fond=(NAVY, NAVY2), accent=GOLD, motif="couronne"),
+    "t7": dict(titre="Le Cœur volé de Saint-Valentin", dossier="t7", fond=((38, 8, 30), (92, 18, 52)), accent=(255, 150, 170), motif="coeur"),
 }
 
 # clé -> accroche (2 lignes max), pages [(fichier, légende)], phrase de fin
@@ -33,6 +34,14 @@ VIDEOS = {
                ("page-060.png", "Des messages codés à déchiffrer"),
                ("page-003.png", "Et la page « Qui a eu la fève ? »")],
         fin="Le livre-jeu à ouvrir avec la galette des rois"),
+    "t7_pov": dict(livre="t7",
+        accroche="POV : tu offres une enquête à résoudre à deux.",
+        pages=[("page-003.png", "Une page de dédicace pour l'offrir"),
+               (("page-032.png", "page-033.png"), "Chacun son dossier d'indices"),
+               ("page-016.png", "Le village de Saint-Valentin"),
+               ("page-027.png", "Un billet doux à décrypter"),
+               ("page-009.png", "Douze suspects, un seul coupable")],
+        fin="L'idée cadeau Saint-Valentin si ta moitié adore les enquêtes"),
 }
 
 
@@ -56,7 +65,7 @@ def texte_centre(d, txt, font, y, fill, maxw=900, stroke=0, interligne=1.12):
     return y
 
 
-def fond(c1, c2):
+def fond(c1, c2, motif="couronne", accent=GOLD):
     im = Image.new("RGBA", (W, H)); a = np.linspace(0, 1, H)[:, None, None]
     arr = (np.array(c1)[None, None] * (1 - a) + np.array(c2)[None, None] * a).repeat(W, 1)
     im = Image.fromarray(arr.astype("uint8"), "RGB").convert("RGBA"); d = ImageDraw.Draw(im)
@@ -64,10 +73,14 @@ def fond(c1, c2):
     for _ in range(90):
         x, y, r = rng.uniform(0, W), rng.uniform(0, H * 0.8), rng.uniform(1, 3)
         d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, int(rng.uniform(60, 180))))
-    # guirlande de couronnes (rappel de la couverture)
+    # guirlande (rappel de la couverture) : couronnes ou cœurs
     for k in range(9):
         x = 60 + k * 120; y = 70 + 18 * math.sin(k * 0.9)
-        d.polygon([(x - 18, y + 14), (x - 18, y - 6), (x - 9, y + 4), (x, y - 12), (x + 9, y + 4), (x + 18, y - 6), (x + 18, y + 14)], fill=GOLD)
+        if motif == "coeur":
+            d.ellipse((x - 16, y - 12, x, y + 4), fill=accent); d.ellipse((x, y - 12, x + 16, y + 4), fill=accent)
+            d.polygon([(x - 16, y - 3), (x + 16, y - 3), (x, y + 18)], fill=accent)
+        else:
+            d.polygon([(x - 18, y + 14), (x - 18, y - 6), (x - 9, y + 4), (x, y - 12), (x + 9, y + 4), (x + 18, y - 6), (x + 18, y + 14)], fill=accent)
     d.line([(0, 60)] + [(60 + k * 120, 56 + 18 * math.sin(k * 0.9)) for k in range(9)] + [(W, 60)], fill=(200, 170, 90), width=2)
     return im
 
@@ -91,15 +104,20 @@ def poser(fr, img, cx, cy, scale=1.0, angle=0.0, alpha=1.0):
     fr.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
 
 
-def bandeau(titre):
+def bandeau(titre, couleur=GOLD):
     lay = L(); d = ImageDraw.Draw(lay); y0 = H - 440   # au-dessus de la légende TikTok
-    d.rectangle((0, y0, W, y0 + 120), fill=(0, 0, 0, 175))
     f1, f2 = F("Caladea-Bold.ttf", 54), F("Carlito-Bold.ttf", 40)
     t2 = "sur Amazon · Maël Kerjean"
     w = d.textlength(titre, font=f1) + 30 + d.textlength(t2, font=f2)
-    x = W / 2 - w / 2
-    d.text((x, y0 + 30), titre, font=f1, fill=GOLD); x += d.textlength(titre, font=f1) + 30
-    d.text((x, y0 + 42), t2, font=f2, fill=WHITE)
+    if w <= W - 80:
+        d.rectangle((0, y0, W, y0 + 120), fill=(0, 0, 0, 175))
+        x = W / 2 - w / 2
+        d.text((x, y0 + 30), titre, font=f1, fill=couleur); x += d.textlength(titre, font=f1) + 30
+        d.text((x, y0 + 42), t2, font=f2, fill=WHITE)
+    else:                                   # titre long : deux lignes
+        d.rectangle((0, y0 - 40, W, y0 + 140), fill=(0, 0, 0, 175))
+        d.text((W / 2 - d.textlength(titre, font=f1) / 2, y0 - 18), titre, font=f1, fill=couleur)
+        d.text((W / 2 - d.textlength(t2, font=f2) / 2, y0 + 64), t2, font=f2, fill=WHITE)
     return lay
 
 
@@ -116,13 +134,21 @@ def puce(txt, y, couleur):
 def build(cle, out):
     V = VIDEOS[cle]; B = LIVRES[V["livre"]]; dos = os.path.join(LIV, B["dossier"])
     cover = Image.open(os.path.join(dos, "couverture_face.png")).convert("RGBA")
-    cover = cover.filter(ImageFilter.UnsharpMask(1.2, 60, 2))
+    cover = cover.resize((700, int(cover.height * 700 / cover.width)), Image.LANCZOS)
+    def page(f, larg):
+        p = Image.open(os.path.join(dos, f)).convert("RGBA")
+        return p.resize((larg, int(p.height * larg / p.width)), Image.LANCZOS)
     pages = []
     for f, leg in V["pages"]:
-        p = Image.open(os.path.join(dos, f)).convert("RGBA")
-        p = p.resize((760, int(p.height * 760 / p.width)), Image.LANCZOS)
-        pages.append((p, leg))
-    bg = fond(*B["fond"]); band = bandeau(B["titre"])
+        if isinstance(f, tuple):            # deux pages côte à côte (ex. les deux dossiers du jeu à deux)
+            a, b = page(f[0], 480), page(f[1], 480)
+            duo = Image.new("RGBA", (1010, max(a.height, b.height) + 80), (0, 0, 0, 0))
+            duo.alpha_composite(a.rotate(3, resample=Image.BICUBIC, expand=True), (0, 20))
+            duo.alpha_composite(b.rotate(-3, resample=Image.BICUBIC, expand=True), (500, 30))
+            pages.append((duo, leg))
+        else:
+            pages.append((page(f, 760), leg))
+    bg = fond(*B["fond"], motif=B["motif"], accent=B["accent"]); band = bandeau(B["titre"], B["accent"])
 
     # minutage (s)
     T_ACC, T_PAGE, T_FIN = 2.8, 2.3, 4.2
@@ -165,7 +191,7 @@ def build(cle, out):
         t = fi / FPS; fr = bg.copy()
         if t < t_pages:                                   # couverture + accroche
             n = min(len(mots), 1 + int(t / t_mot))
-            sc = 1.30 + 0.12 * (t / t_pages)
+            sc = 0.96 + 0.09 * (t / t_pages)
             poser(fr, cover, W / 2, 990, sc, -3 + 2 * t / t_pages)
             fr.alpha_composite(acc[n])
         elif t < t_fin:                                   # on feuillette
@@ -181,7 +207,7 @@ def build(cle, out):
                 tmp = pu.copy(); tmp.putalpha(tmp.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(tmp)
         else:                                             # fin
             el = t - t_fin; e = ease(el / 0.5)
-            poser(fr, cover, W / 2, 840, 1.15 + 0.08 * e, 0)
+            poser(fr, cover, W / 2, 840, 0.83 + 0.05 * e, 0)
             fr.alpha_composite(fin); fr.alpha_composite(finbtn)
         fr.alpha_composite(band)
         p.stdin.write(fr.convert("RGB").tobytes())
