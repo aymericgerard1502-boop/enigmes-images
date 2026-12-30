@@ -338,11 +338,40 @@ def suspects_layer(names, cols, shown, pops, letters=None):
     draw_rich(d, [[str(n), GOLD], ["suspects", WHITE]], big, 700, stroke=8)
     return lay
 
+# ------------------------------------------------------------------ vague 6 : les 3 premières secondes
+# Mystère concret dit dès la 1re image (pas d'écran fixe), question posée tout de suite, suspects visibles.
+ACCROCHES = {
+    ("La-Nuit-de-l-Ankou", 5): "Quelqu'un a enfermé un chat noir dans la chapelle.",
+    ("La-Nuit-de-l-Ankou", 2): "Toutes les bougies se sont éteintes d'un coup.",
+    ("La-Nuit-de-l-Ankou", 3): "Ce portrait s'est mis à pleurer.",
+    ("La-Nuit-de-l-Ankou", 9): "Quelqu'un a touché à la faux de l'Ankou.",
+    ("La-Nuit-de-l-Ankou", 8): "Cette nuit, la cloche a sonné trois coups.",
+}
+
+def ouverture_layer(words, n, pop, q, show_q, names, cols, letters, badge):
+    lay = L(); d = ImageDraw.Draw(lay)
+    f = F("Carlito-Bold.ttf", 40); bw = d.textlength(badge, font=f) + 60; bx = (W - bw) / 2 - 40
+    d.rounded_rectangle((bx, 250, bx + bw, 320), 35, fill=RED); d.text((bx + 30, 263), badge, font=f, fill=WHITE)
+    shown = [[w, GOLD] for w in words[:n]]
+    y = draw_rich(d, shown, F("Caladea-Bold.ttf", 112), 370 - int(12 * (1 - pop)), width=900, stroke=9, spacing=1.06)
+    y_full = draw_rich(ImageDraw.Draw(L()), [[w, GOLD] for w in words], F("Caladea-Bold.ttf", 112), 370, width=900, stroke=9, spacing=1.06)
+    if show_q:
+        draw_rich(d, [[w, WHITE] for w in q.upper().split()], F("Carlito-Bold.ttf", 66), y_full + 40, width=880, stroke=8)
+    k = len(names); r, gap, nfs = {3: (84, 260, 48), 4: (72, 215, 42), 5: (60, 176, 36)}[k]
+    cx0 = W / 2 - 40 - gap * (k - 1) / 2; cy = 1250
+    for i, nm in enumerate(names):
+        cx = cx0 + i * gap; ch = letters[i] if letters else nm[0]
+        d.ellipse((cx - r - 7, cy - r - 7, cx + r + 7, cy + r + 7), fill=WHITE); d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=cols[i])
+        bf = F("Caladea-Bold.ttf", int(r * 1.2)); d.text((cx - d.textlength(ch, font=bf) / 2, cy - bf.size * 0.62), ch, font=bf, fill=BLACK)
+        nf = F("Carlito-Bold.ttf", nfs)
+        d.text((cx - d.textlength(nm, font=nf) / 2, cy + r + 18), nm, font=nf, fill=WHITE, stroke_width=6, stroke_fill=BLACK)
+    return lay
+
 # ------------------------------------------------------------------ montage
 NOMBRES = ("zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept "
            "dix-huit dix-neuf vingt vingt-et-un vingt-deux vingt-trois vingt-quatre").split()
 
-def build(slug, num, out, voice="fr_FR-tom-medium", secs=8, defi=False, moteur=None, jour=None, hier=None, abc=False):
+def build(slug, num, out, voice="fr_FR-tom-medium", secs=8, defi=False, moteur=None, jour=None, hier=None, abc=False, accroche=None):
     """jour/hier : calendrier de l'Avent (badge « JOUR X/24 », réponse de la veille en ouverture) ; abc : suspects A/B/C."""
     livre, e = V.load(slug, num)
     plan = None if e.get("plan_grille") else V.crop_plan(os.path.join(V.KIT, e["image"]))
@@ -366,7 +395,10 @@ def build(slug, num, out, voice="fr_FR-tom-medium", secs=8, defi=False, moteur=N
     nb = NOMBRES[ns].capitalize()
     # les lettres A/B/C restent à l'écran ; à l'oral, les prénoms seuls (les lettres isolées font bégayer la voix)
     presentation = f"{nb} suspects : {', '.join(names[:-1])} et {names[-1]}. Écoute bien les indices."
-    lines = [("hook", ouverture), ("setup", e["incident"]), ("suspects", presentation)]
+    if accroche:   # vague 6 : l'accroche remplace l'écran défi ET le récit d'ouverture (même mystère, dit en une phrase)
+        lines = [("hook", f"{accroche} ⏸ {q}"), ("suspects", presentation)]
+    else:
+        lines = [("hook", ouverture), ("setup", e["incident"]), ("suspects", presentation)]
     for i, c in enumerate(e["indices"]): lines.append((f"clue{i}", c))
     pauses = {}
     if moteur:   # vague 5 : voix féminine de conteuse, rythmée phrase par phrase (voix_off.py)
@@ -395,7 +427,7 @@ def build(slug, num, out, voice="fr_FR-tom-medium", secs=8, defi=False, moteur=N
     # --- son : voix + musique avec effacement sous la voix + tic-tac du minuteur
     mix = np.zeros(int((dur + 1) * SR)); voice_env = np.zeros_like(mix)
     for k, _ in lines:
-        i = int((T[k][0] + 0.08) * SR); a = audio[k]
+        i = int((T[k][0] + (0.0 if (accroche and k == "hook") else 0.08)) * SR); a = audio[k]
         mix[i:i + len(a)] += a; voice_env[i:i + len(a)] = 1
     if moteur: mix = voix_conteuse(mix)
     k = int(0.25 * SR); voice_env = np.convolve(voice_env, np.ones(k) / k, mode="same")
@@ -456,7 +488,12 @@ def build(slug, num, out, voice="fr_FR-tom-medium", secs=8, defi=False, moteur=N
            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     qcache = {}
-    t_story_end = T["setup"][1]
+    t_story_end = T["hook"][1] if accroche else T["setup"][1]
+    if accroche:
+        acc_words = hook_words_of(accroche)
+        t_acc = len(audio["hook"]) / SR * len(accroche) / (len(accroche) + len(q) + 8)   # part de l'accroche dans la réplique
+        starts = [t_acc * sum(len(w) + 1 for w in acc_words[:j]) / (len(accroche) + 1) for j in range(len(acc_words))]
+        ocache = {}
     for fi in range(int(dur * FPS)):
         t = fi / FPS
         if t < t_story_end + 0.3:
@@ -465,6 +502,18 @@ def build(slug, num, out, voice="fr_FR-tom-medium", secs=8, defi=False, moteur=N
             S.rose(d, 250, S.GROUND_Y, t); S.sardine(d, 560, S.GROUND_Y, t)
             if "billet" in e["incident"].lower() and t > T["setup"][0]: S.ticket(d, 760, S.GROUND_Y - 14, t)
             sc["front"](fr, d, t)
+            if accroche:
+                fr = zoom(fr, 1.0 + 0.10 * min(1, t / max(0.1, t_story_end)))
+                fr.alpha_composite(Image.new("RGBA", (W, H), (6, 6, 18, 100)))
+                n = sum(1 for s0 in starts if s0 <= t); pop = round(ease(min(1, (t - starts[n - 1]) / 0.18)), 2)
+                key = (n, pop, t >= t_acc)
+                if key not in ocache:
+                    ocache[key] = ouverture_layer(acc_words, n, pop, q, t >= t_acc, names, cols, letters,
+                                                  f"ÉNIGME · {livre['livre'].upper()}")
+                fr.alpha_composite(ocache[key])
+                if t > t_story_end - 0.1:
+                    paste_alpha(fr, dim_bg, ease((t - t_story_end + 0.1) / 0.4))
+                p.stdin.write(fr.convert("RGB").tobytes()); continue
             if t < T["hook"][1]:
                 fr.alpha_composite(Image.new("RGBA", (W, H), (10, 8, 26, 190 if defi_lay is not None else 150)))
                 if defi_lay is not None:
@@ -788,6 +837,9 @@ if __name__ == "__main__":
         m = next((x.split("=")[1] for x in sys.argv if x.startswith("--moteur=")), "chatter")
         hier = V.load(a[0], a[1] - 1)[1]["coupable"] if a[1] > 1 else None
         print(build(*a, voice=v, defi=True, moteur=m, jour=a[1], hier=hier, abc=True))
+    elif "--vague6" in sys.argv:                                       # vague 6 : vague 5 + nouvelle ouverture (3 premières secondes)
+        m = next((x.split("=")[1] for x in sys.argv if x.startswith("--moteur=")), "chatter")
+        print(build(*a, voice=v, defi=True, moteur=m, abc=True, accroche=ACCROCHES[(a[0], a[1])]))
     else:                                                              # vague 5 : vague 4 + voix de conteuse (Chatterbox, choix « A » d'Aymeric)
         m = next((x.split("=")[1] for x in sys.argv if x.startswith("--moteur=")), "chatter")
         print(build(*a, voice=v, defi=True, moteur=m))

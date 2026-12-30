@@ -415,6 +415,50 @@ def scene_train():
     def front(fr, dd, t): snow(dd, t)
     return dict(static=im, back=back, front=front)
 
+
+def scene_ankou():
+    """Vague 6 : manoir breton la nuit (La Nuit de l'Ankou) : lune voilée, fenêtres à la bougie, brume qui dérive."""
+    im = sky((8, 9, 22), (34, 38, 62)); d = ImageDraw.Draw(im, "RGBA")
+    halo = Image.new("RGBA", (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(halo)
+    for r, a in ((260, 18), (190, 30), (140, 45)): hd.ellipse((800 - r, 300 - r, 800 + r, 300 + r), fill=(200, 210, 235, a))
+    im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(30)))
+    d.ellipse((730, 230, 870, 370), fill=(232, 234, 240)); d.ellipse((762, 250, 790, 278), fill=(210, 212, 222))
+    st = stars(seed=7, n=70, ymax=800)
+    # manoir : corps, deux tours, chapelle
+    M = (16, 15, 34)
+    d.rectangle((150, 1020, 930, 1480), fill=M)
+    d.polygon([(130, 1020), (950, 1020), (870, 900), (210, 900)], fill=M)
+    for tx in (150, 860):
+        d.rectangle((tx - 10, 860, tx + 90, 1480), fill=M); d.polygon([(tx - 25, 860), (tx + 105, 860), (tx + 40, 690)], fill=M)
+    d.rectangle((960, 1120, 1080, 1480), fill=M); d.polygon([(950, 1120), (1090, 1120), (1020, 1010)], fill=M)
+    d.line((1020, 960, 1020, 1012), fill=M, width=10); d.line((1000, 978, 1040, 978), fill=M, width=10)
+    for cx in (330, 760): d.rectangle((cx - 16, 850, cx + 16, 920), fill=M)
+    wins = [(x, y) for y in (1080, 1260) for x in (250, 360, 470, 600, 710)] + [(180, 960), (890, 960)]
+    # arbres nus
+    def arbre(x, base, h, sens):
+        d.line((x, base, x, base - h), fill=INK, width=18)
+        for k in range(5):
+            y = base - h * (0.35 + 0.13 * k); L = h * (0.32 - 0.04 * k)
+            d.line((x, y, x + sens * L, y - L * 0.6), fill=INK, width=8)
+            d.line((x, y + 20, x - sens * L * 0.7, y - L * 0.5), fill=INK, width=6)
+    arbre(60, 1500, 620, 1); arbre(1030, 1500, 480, -1)
+    d.rectangle((0, 1480, W, H), fill=(14, 14, 30))
+    nappes = [(1400 + 90 * k, 0.6 + 0.25 * k, 70 + 25 * k) for k in range(4)]
+    def back(fr, dd, t):
+        draw_stars(dd, st, t)
+        for k, (wx, wy) in enumerate(wins):
+            f = 0.75 + 0.25 * math.sin(t * 7 + k * 1.9) * math.sin(t * 3.1 + k)
+            dd.rounded_rectangle((wx, wy, wx + 44, wy + 70), 20, fill=(int(255 * f), int(180 * f), int(80 * f)))
+    def front(fr, dd, t):
+        brume = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(brume)
+        for k, (y, v, a) in enumerate(nappes):
+            x = (t * 40 * v + k * 300) % (W + 900) - 900
+            for j in range(3):
+                bd.ellipse((x + j * 520, y - 70, x + j * 520 + 900, y + 90), fill=(170, 180, 205, a))
+        fr.alpha_composite(brume.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(10)).resize((W, H)))
+    return dict(static=im, back=back, front=front)
+
 def make_scene(slug):
     return {"Le-Train-des-Neiges": scene_train, "Tempete-sur-Belle-Ile": scene_belle_ile,
-            "Vendanges-tardives": scene_vendanges, "Les-Santons-de-Minuit": scene_santons}.get(slug, scene_train)()
+            "Vendanges-tardives": scene_vendanges, "Les-Santons-de-Minuit": scene_santons,
+            "La-Nuit-de-l-Ankou": scene_ankou}.get(slug, scene_train)()
