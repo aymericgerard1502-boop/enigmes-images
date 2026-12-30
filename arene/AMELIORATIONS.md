@@ -47,10 +47,11 @@ Bilan Metricool envoyé à Aymeric le 24/11 (vues · likes · commentaires · pa
 
 **Bilan du 30/12 (Metricool, 22 vidéos stabilisées du 20/11 au 25/12, vues · likes · partages) :** médiane 720 vues (vague 2 : 771), 5,4 likes et 0,1 partage en moyenne hors exception, abonnés 2 131 → 2 128. Les deux changements de la vague 3 n'ont pas fait bouger les vues. Temps de visionnage et décrochage toujours inconnus (chiffres TikTok Studio jamais reçus).
 **Exception : 08/12 pass Culture, 8 077 vues · 109 likes · 11 commentaires · 52 partages** (10 fois la normale), sans aucun abonné gagné. Ce qui la distingue : un objet que tous les 18-30 ans connaissent et possèdent (« le pass Culture de tes 18 ans »), une perte nette et simple (150 € → 0), un sujet très relayé dans les médias la veille. Les sujets fiscaux techniques (TSCA, CSG, indemnités de rupture) restent à ~700. Prudence : une seule vidéo, ça peut être de la chance.
+Chiffres TikTok Studio du pass Culture (fournis le 30/12) : 8 107 vues · 7 200 spectateurs (96 % nouveaux, 100 % non abonnés) · 10,9 s de visionnage moyen (vs 5,5-7,2 s avant) · 3,69 % jusqu'au bout (vs 1,2-2 %) · 14 enregistrements · 0 abonné · public à 68 % féminin · pic de likes à 0:00 (17 % des likes sur le chiffre d'ouverture). Le sujet retient deux fois mieux, l'objectif de plus de 8 s est atteint sur cette vidéo. Seuls ~4 % voient la fin, donc un appel à s'abonner placé à la fin ne toucherait presque personne.
 Suggestion de Claude pour la vague 4 : choisir uniquement des sujets qui touchent un objet du quotidien des 18-30 ans, nommé dans le choc (pass Culture, APL, bourse, repas Crous, permis, ticket resto, forfait, abonnement…), avec une perte ou un gain simple. En attente de la décision d'Aymeric ; la tâche continue avec les réglages actuels.
 
 ## Liste d'attente (une idée par vague, dans cet ordre sauf décision contraire)
-1. Phrase finale d'abonnement : « Abonne-toi : demain, une autre mesure passe au calcul. »
+1. Appel à s'abonner placé tôt (vers 3-5 s, pas à la fin : seuls ~4 % voient la fin) : « Abonne-toi : chaque jour, une mesure passe au calcul. »
 2. Voix légèrement plus rapide (vitesse 0.80).
 3. Série « Si [candidat] est élu » (tous les grands candidats, même modèle).
 4. Énigmes chiffrées sur l'argent public (« 1 milliard, c'est combien pour toi ? »).
