@@ -1,0 +1,150 @@
+{
+ "slug": "si_pass-navigo",
+ "rubrique": "SI ÇA PASSE · TRANSPORTS",
+ "source": "Sources : Île-de-France Mobilités, Selectra (17/12), Sortir à Paris, Le Bonbon (1/12), Yespark (14/12)",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "+2,60 €",
+  "legende": "par mois sur\nton pass Navigo",
+  "tag": "VOTÉ · 1er JANVIER"
+ },
+ "phrases": [
+  {
+   "dit": "C'est voté : au 1er janvier, ton pass Navigo coûte 2 euros 60 de plus par mois.",
+   "affiche": "C'est voté : au 1er janvier, ton pass Navigo coûte **2,60 €** de plus par mois.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "La règle : le mois passe de 90 euros 80 à 93 euros 40.",
+   "affiche": "La règle : le mois passe de 90,80 € à **93,40 €**.",
+   "carte": {
+    "type": "checks",
+    "label": "TON NAVIGO AU 1er JANVIER",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Mois : 90,80 € → 93,40 €"
+     ],
+     [
+      false,
+      "Ticket : 2,55 € → 2,60 €"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Concrètement ? Tu paies ton pass seul, toute l'année.",
+   "affiche": "Concrètement ? Tu paies ton pass **seul**, toute l'année.",
+   "carte": {
+    "type": "calcul",
+    "label": "HYPOTHÈSE : 12 MOIS, SANS EMPLOYEUR",
+    "lignes": [
+     [
+      "2026 : 12 × 90,80 €",
+      "1 089,60 €",
+      0.3
+     ],
+     [
+      "2027 : 12 × 93,40 €",
+      "1 120,80 €",
+      1.0
+     ]
+    ],
+    "total": [
+     "Écart sur l'année",
+     "+31,20 €",
+     1.7
+    ]
+   }
+  },
+  {
+   "dit": "Et là, ça fait 31 euros 20 de plus sur l'année.",
+   "affiche": "Et là, ça fait **31,20 €** de plus sur l'année.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 31.2,
+    "prefixe": "+",
+    "suffixe": " €",
+    "legende": [
+     "par an,",
+     "si tu paies seul ton pass"
+    ],
+    "entier": false
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, ton employeur paie toujours la moitié. Ta part : 46 euros 70 par mois.",
+   "affiche": "Bon, ton employeur paie toujours **la moitié**. Ta part : 46,70 € par mois.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Employeur : 50 % du pass"
+     ],
+     [
+      true,
+      "Imagine R : pas avant la rentrée"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour Île-de-France Mobilités, ça finance les nouvelles lignes. Et la hausse est plafonnée.",
+   "affiche": "Pour Île-de-France Mobilités, ça finance les **nouvelles lignes**. Et la hausse est plafonnée.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Île-de-France Mobilités",
+    "lignes": [
+     "Payer les lignes 15,",
+     "18 et le RER E.",
+     "Hausse plafonnée."
+    ]
+   }
+  },
+  {
+   "dit": "Pour les socialistes et écologistes de la Région, c'est plus cher, pour un service qui ne suit pas.",
+   "affiche": "Pour les socialistes et écologistes de la Région, c'est **plus cher**, pour un service qui ne suit pas.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "Groupe PS-écologistes (Région)",
+    "lignes": [
+     "Toujours plus cher,",
+     "pour un service",
+     "qui ne suit pas."
+    ]
+   }
+  },
+  {
+   "dit": "Voté le 9 décembre par Île-de-France Mobilités. En vigueur au 1er janvier.",
+   "affiche": "Voté le **9 décembre** par Île-de-France Mobilités. En vigueur au 1er janvier.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "VOTÉ",
+    "sous": "Conseil d'IDFM · 9/12/2026",
+    "suite": "1er JANVIER 2027",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
