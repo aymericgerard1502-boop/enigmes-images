@@ -59,7 +59,7 @@ Chiffres TikTok Studio du pass Culture (fournis le 30/12) : 8 107 vues · 7 200 
 - On écarte les sujets fiscaux abstraits (taxes techniques, CSG, niches, indemnités, droits de succession) et les sujets qui concernent surtout une autre génération, même racontés « à travers tes grands-parents ».
 - Si l'actualité des 7 derniers jours n'offre aucun sujet de ce type : élargir à 14 jours, ou prendre une mesure qui entre en vigueur ce mois-ci (début janvier : beaucoup de changements au 1er janvier). Toujours vérifier le statut au jour même.
 Hypothèse : temps de visionnage moyen > 8 s et vues au-dessus de 1 000 en médiane, plus de partages.
-Vidéos de la vague (jours de publication) : 31/12, 02/01, 04/01, 05/01, 07/01. Bilan le 08/01, avec les chiffres TikTok Studio de 2 ou 3 vidéos.
+Vidéos de la vague (jours de publication) : 31/12, 02/01, 04/01, 05/01, 07/01. Publiées : 31/12 pass Navigo +2,60 €/mois au 1er janvier (choc +2,60 €, « ton pass Navigo », 19:54). Bilan le 08/01, avec les chiffres TikTok Studio de 2 ou 3 vidéos.
 
 ## Liste d'attente (une idée par vague, dans cet ordre sauf décision contraire)
 1. Appel à s'abonner placé tôt (vers 3-5 s, pas à la fin : seuls ~4 % voient la fin) : « Abonne-toi : chaque jour, une mesure passe au calcul. »
