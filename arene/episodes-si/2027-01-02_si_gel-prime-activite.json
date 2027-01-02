@@ -1,0 +1,150 @@
+{
+ "slug": "si_gel-prime-activite",
+ "rubrique": "SI ÇA PASSE · TRAVAIL",
+ "source": "Sources : OFCE, economie.gouv.fr, Opcodirect, Tpeactu, Dates et droits",
+ "voix": {
+  "modele": "fr_FR-tom-medium",
+  "vitesse": 0.88
+ },
+ "choc": {
+  "valeur": "−160 €",
+  "legende": "par an en moyenne\nsur ta prime d'activité",
+  "tag": "VOTÉ · GEL EN 2027"
+ },
+ "phrases": [
+  {
+   "dit": "C'est voté : ta prime d'activité est gelée en 2027. Moins 160 euros par an, en moyenne.",
+   "affiche": "C'est voté : ta prime d'activité est **gelée** en 2027. **−160 €** par an, en moyenne.",
+   "geste": "siffle"
+  },
+  {
+   "dit": "D'habitude, elle suit les prix en avril. Pas cette année.",
+   "affiche": "D'habitude, elle suit les prix en avril. **Pas cette année.**",
+   "carte": {
+    "type": "checks",
+    "label": "TA PRIME AU 1er AVRIL 2027",
+    "pas": 0.6,
+    "lignes": [
+     [
+      false,
+      "Hausse prévue : 2,3 % → 0"
+     ],
+     [
+      false,
+      "Forfait bloqué : 638,28 €"
+     ]
+    ]
+   },
+   "geste": "pointe"
+  },
+  {
+   "dit": "Personne seule ? Forfait bloqué à 638 euros 28, au lieu d'environ 653.",
+   "affiche": "Personne seule ? Forfait bloqué à **638,28 €**, au lieu d'environ 653 €.",
+   "carte": {
+    "type": "calcul",
+    "label": "PAR MOIS · HYPOTHÈSE PRIX +2,3 %",
+    "lignes": [
+     [
+      "Sans gel (+2,3 %)",
+      "652,96 €",
+      0.3
+     ],
+     [
+      "Avec le gel",
+      "638,28 €",
+      1.0
+     ]
+    ],
+    "total": [
+     "Écart",
+     "−14,68 €",
+     1.7
+    ]
+   }
+  },
+  {
+   "dit": "Au total, l'OFCE chiffre la perte à 160 euros par an, en moyenne.",
+   "affiche": "Au total, l'OFCE chiffre la perte à **160 €** par an, en moyenne.",
+   "carte": {
+    "type": "compteur",
+    "valeur": 160,
+    "prefixe": "−",
+    "suffixe": " €",
+    "legende": [
+     "par an en moyenne,",
+     "selon l'OFCE"
+    ],
+    "entier": true
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Bon, personne ne perd ses droits. Et le RSA suit toujours les prix.",
+   "affiche": "Bon, personne ne **perd ses droits**. Et le RSA suit toujours les prix.",
+   "carte": {
+    "type": "checks",
+    "label": "CE QUI NE CHANGE PAS",
+    "pas": 0.6,
+    "lignes": [
+     [
+      true,
+      "Tes droits à la prime"
+     ],
+     [
+      true,
+      "RSA et AAH revalorisés"
+     ]
+    ]
+   }
+  },
+  {
+   "dit": "Pour le gouvernement, c'est exceptionnel. Et ça économise 332 millions.",
+   "affiche": "Pour le gouvernement, c'est **exceptionnel**. Et ça économise 332 millions.",
+   "carte": {
+    "type": "camp",
+    "camp": "POUR",
+    "qui": "Gouvernement",
+    "lignes": [
+     "Mesure exceptionnelle,",
+     "limitée dans le temps.",
+     "332 M€ d'économies."
+    ]
+   }
+  },
+  {
+   "dit": "Pour l'OFCE, c'est régressif : 87 % de la perte touche les plus modestes.",
+   "affiche": "Pour l'OFCE, c'est **régressif** : 87 % de la perte touche les plus modestes.",
+   "carte": {
+    "type": "camp",
+    "camp": "CONTRE",
+    "qui": "OFCE (institut d'économie)",
+    "lignes": [
+     "Mesure régressive :",
+     "87 % de la perte",
+     "sur les plus modestes."
+    ]
+   }
+  },
+  {
+   "dit": "C'est la loi, validée par le Conseil constitutionnel le 30 décembre.",
+   "affiche": "C'est la loi, validée par le Conseil constitutionnel le **30 décembre**.",
+   "carte": {
+    "type": "tampon",
+    "tampon": "ADOPTÉ",
+    "sous": "Loi de finances 2027 · 30/12/2026",
+    "suite": "GEL AU 1er AVRIL",
+    "apres": 1.2
+   },
+   "geste": "carton"
+  },
+  {
+   "dit": "Alors, pour ou contre ? Ton camp en commentaire.",
+   "affiche": "Alors, **pour** ou **contre** ? Ton camp en commentaire.",
+   "carte": {
+    "type": "cta",
+    "appel": "Ton camp en commentaire ↓"
+   },
+   "geste": "deux"
+  }
+ ]
+}
